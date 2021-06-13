@@ -4,6 +4,7 @@
 
 ### Example :
 const game = new Stage();
-game.add(game.stage)
+
+game.add(game.stage);
 
 ### The stage is where the magic will happen.
