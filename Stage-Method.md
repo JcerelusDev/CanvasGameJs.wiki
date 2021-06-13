@@ -1,6 +1,5 @@
 ## How to use Stage()
-### you need to declare a variable to hold
-the game object.
+### you need to declare a variable to hold the game object.
 
 ## Example :
 
