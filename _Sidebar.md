@@ -1,0 +1,3 @@
+## CanvasGameJs
+### Stage()
+add()
