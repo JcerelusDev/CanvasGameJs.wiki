@@ -18,6 +18,7 @@ game.fps = 15
 game.drawGame = function(){
 
 // draw everything here
+
 }
 
 
@@ -29,11 +30,13 @@ If not use it like that
 game.drawGame = function(){
 
 // draw everything here
+
 }
 
 
 ### Good to know
 no need to use clear 
+
 no need to use requestAnimationFrame
 
 
