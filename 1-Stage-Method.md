@@ -8,5 +8,6 @@ you don't need the canvas tag in your html file.
 
 ### const game = new Stage();
 
+
 This allows you to initialize the main game
 object.
