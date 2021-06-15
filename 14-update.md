@@ -5,6 +5,9 @@ This is where you gonna have to update all of the game sprite etc...
 
 ### Example :
 
+Considering we use the same game object from the beginning
+
+
 game.update = function(){
 
 // update everything here
