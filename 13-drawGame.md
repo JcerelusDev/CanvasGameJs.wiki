@@ -12,15 +12,22 @@ Considering we use the same game object from the beginning
 Use game.fps = the number of your choice.
 
 game.fps = 15
+
+// this is game loop
+
 game.drawGame = function(){
+
 // draw everything here
 }
 
 
 
 If not use it like that
-// this is game loop
+
+
+
 game.drawGame = function(){
+
 // draw everything here
 }
 
