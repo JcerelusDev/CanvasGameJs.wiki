@@ -6,3 +6,13 @@ clear(0,0,gW,gH)
 gW is canvas width
 
 gH us canvas height.
+
+### You can use it if you don't want to use the library game loop, but you better use the Library game loop.
+
+
+With the library game loop
+You gain lots of time of coding
+and you don't have to use the 
+clear method 
+
+
