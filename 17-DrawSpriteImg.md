@@ -10,7 +10,7 @@ player.image.src ="player.png"
 
 ### Notice that we don't use color for the sprite, instead
 we use image because we wish to draw image, but we still call
- the method sprite the way
+ the method sprite the same way
 
 
 ### Example :
