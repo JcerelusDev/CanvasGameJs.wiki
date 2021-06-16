@@ -3,7 +3,7 @@
 That method is used to detect wether 
 any character on the screen is
 less than the canvas 
-edge meaning  <= 0
+Left edge meaning  <= 0
  
 or greather than 
 the canvas width
