@@ -15,5 +15,5 @@ we use image because we wish to draw image, but we still call
 
 ### Example :
 
-player.drawSprite(player.x,player.y,player.w,player.h)
+player.drawSprite(player.image,player.x,player.y,player.w,player.h)
 
