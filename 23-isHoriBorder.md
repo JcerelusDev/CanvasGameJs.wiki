@@ -2,13 +2,12 @@
 
 That method is used to detect wether 
 any character on the screen is
-less than the canvas edge meaning
- <= 0
+less than the canvas 
+edge meaning  <= 0
  
 or greather than 
 the canvas width
-meaning 
->= canvas.width 
+meaning  >= canvas.width 
 
 in x axis
 
@@ -26,5 +25,7 @@ if(isHoriBorder(player)){
 
 
 It detects if the x position of the
-player is <=0 or if it is >=canvas.width 
+player is <=0 or 
+
+if it is  >=canvas.width 
 .
