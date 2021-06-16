@@ -2,10 +2,13 @@
 
 That method is used to detect wether 
 any character on the screen is
-less than the canvas edge meaning <= 0
- or greather than 
+less than the canvas edge meaning
+ <= 0
+ 
+or greather than 
 the canvas width
-meaning >= canvas.width 
+meaning 
+>= canvas.width 
 
 in x axis
 
