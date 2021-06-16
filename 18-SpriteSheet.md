@@ -1,10 +1,12 @@
 # How to use the SpriteSheet object
 
-To use the sprite method you
+To use the SpriteSheet method you
 hold it in a variable
 
 ### Example :
-var player = new Sprite(0,3,51,71,30,40,32,32,10,10,"red","player")
+var player = new Sprite(0,3,51,71,30,40,32,32,10,10,"player")
+
+then player.image.src ="playerSpriteSheet.png"
 
 ### code explaination
 col = 0 // first column of the spritesheet image // col value depends on you and your spriteSheet 
