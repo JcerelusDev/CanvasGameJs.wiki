@@ -2,7 +2,7 @@
 
 That method is used to detect wether 
 any character on the screen is
-less than the canvas edge
+less than the canvas Top edge
  meaning <= 0
  
  or greather than 
