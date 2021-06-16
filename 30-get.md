@@ -6,7 +6,7 @@ for dom manipulation
 
 ### Example : 
 
-if we have <button id="btn">Start</button>
+if we have &lt;button id="btn"&gt;Start&lt;/button&gt;
 
 normally you use 
 
