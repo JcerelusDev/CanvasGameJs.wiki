@@ -18,7 +18,7 @@ in y axis .
 Considering we use the same player object
 we used earlier
 
-if(isVertuBorder(player)){
+if(isVertiBorder(player)){
 
 // do something
 
