@@ -6,9 +6,11 @@ wish to apply gravity to it
 If you want to set it to the player 
 
 player.setGravity(2)
+
  that method is used in case you want to control the gravity manually
 
  You will have to use it like that
+
 player.vy+= player.gravity
 
 player.y+= player.vy
