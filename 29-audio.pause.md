@@ -1,4 +1,4 @@
-# How to use pauseSound method
+# How to use audio.pause method
 
 First of all what is that method
 
@@ -9,6 +9,10 @@ the game with one line of code
 
 ### Example :
 
-pauseSound("yourmusic.mp3")
+Considering we want to stop the sound above
+
+yourSoundVariable.audio.pause()
+
 
 only one simple method
+
