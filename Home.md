@@ -1,4 +1,4 @@
-## Welcome to the canvasGame wiki!
+## Welcome to the canvasGameJS wiki!
 
 CanvasGameJs is a simple canvas based game library.
 
