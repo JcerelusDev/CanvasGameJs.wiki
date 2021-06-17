@@ -28,6 +28,6 @@
 ### isCollide()
 ### isInterCirc()
 ### playSound()
-### pauseSound()
+### audio.pause()
 ### get()
 ### getAll()
