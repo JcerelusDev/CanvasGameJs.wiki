@@ -12,5 +12,5 @@ first you have to hold it in a
 variable so that you can use it
 later 
 
-var yourSoundVariable = new playSound("yoursound.mp3")
+var yourSoundVariable =  new playSound("yoursound.mp3")
 
