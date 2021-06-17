@@ -2,12 +2,15 @@
 
 First of all what is that method
 
-that method is used to add sound to 
+that method is used  to add
+ sound to
 the game with one line of code
-
 
 ### Example :
 
-playSound("yourmusic.mp3")
+first you have to hold it in a
+variable so that you can use it
+later 
 
-only one simple method
+var yourSoundVariable = new playSound("yoursound.mp3")
+
