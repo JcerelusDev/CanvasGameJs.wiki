@@ -3,6 +3,7 @@
 ### First you initialize the game object
 
 ### Example :
+```javascript
 const game = new Stage();
 
 game.add(game.stage);
@@ -12,7 +13,7 @@ game.add(game.stage);
 var gW = game.stage.width = 400
 
 var gH = game.stage.width = 400
-
+```
 the value depends on you
 
 gW stands for the width of the canvas
