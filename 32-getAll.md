@@ -7,6 +7,7 @@ for dom manipulation
 ### Example : 
 
 if we have :
+```html
 <pre><code>
  &lt;a class="link"&gt;How to play&lt;/a&gt;
  
@@ -14,6 +15,7 @@ if we have :
  
  &lt;a class="link"&gt;Quit&lt;/a&gt;
 </code></pre>
+```
 normally you use 
 ```javascript
 var btn = getAll(".btn")
