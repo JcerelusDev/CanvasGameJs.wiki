@@ -28,5 +28,5 @@ var links = getAll(".link")
 ```
 
 then we use a for loop 
-to loop through each if them.
+to loop through each of them.
 
