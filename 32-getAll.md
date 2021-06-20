@@ -20,11 +20,11 @@ if we have :
 
 normally you use 
 ```javascript
-var link = document.querySelectorAll(".link")
+var links = document.querySelectorAll(".link")
 
 // but with the getAll Method it is :
 
-var link = getAll(".link")
+var links = getAll(".link")
 ```
 
 then we use a for loop 
