@@ -20,7 +20,11 @@ if we have :
 
 normally you use 
 ```javascript
-var btn = getAll(".btn")
+var btn = document.querySelector All(".link")
+
+// but with the getAll Method it is :
+
+var btn = getAll(".link")
 ```
 
 then we use a for loop 
