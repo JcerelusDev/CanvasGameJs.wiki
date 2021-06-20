@@ -8,7 +8,7 @@ between two rectangle or two square
  
 
 ### Example :
-
+```javascript
 var myRect1 = new Sprite(30,120,32,32,10,10,"red")
 
 
@@ -20,3 +20,4 @@ if(isCollide(myRect1,myRect2)){
 // do something
 
 }
+```
