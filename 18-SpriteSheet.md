@@ -10,7 +10,9 @@ SpriteSheet(col,row,sw,sh,x,y,w,h,vx,vy,color,id)
 
 var player = new Sprite(0,3,51,71,30,40,32,32,10,10,"player")
 
-//then player.image.src ="playerSpriteSheet.png"
+//then 
+
+player.image.src ="playerSpriteSheet.png"
 ```
 ### code explaination
 col = 0 // first column of the spritesheet image // col value depends on you and your spriteSheet 
