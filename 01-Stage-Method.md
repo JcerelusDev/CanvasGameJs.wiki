@@ -27,6 +27,7 @@ you don't need the canvas tag in your html file.
 
 ## Example :
 ```
+JavaScript
  const game = new Stage();
 ```
 
