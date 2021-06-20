@@ -2,7 +2,9 @@
 the Text Method allows you to draw text on the stage.
 
 ###  Example :
+```javascript
 Text("red","22px","verdana","Hello World",100,230)
+```
 
 1 color
 
