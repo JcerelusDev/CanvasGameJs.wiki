@@ -4,7 +4,7 @@ To use the sprite method you need to
 hold it in a variable
 
 ### Example :
-
+```javascript
 Sprite(x,y,w,h,vx,vy,color,id)
 
 
