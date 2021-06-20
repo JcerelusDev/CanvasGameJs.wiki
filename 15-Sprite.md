@@ -4,6 +4,10 @@ To use the sprite method you need to
 hold it in a variable
 
 ### Example :
+
+Sprite(x,y,w,h,vx,vy,color,id)
+
+
 var player = new Sprite(30,40,32,32,10,10,"red","player")
 
 ### code explaination
