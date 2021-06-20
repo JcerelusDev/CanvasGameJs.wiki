@@ -1,6 +1,6 @@
 # How to use Sprite Object
 
-To use the sprite method you
+To use the sprite method you need to
 hold it in a variable
 
 ### Example :
