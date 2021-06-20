@@ -17,13 +17,13 @@ in y axis .
 
 Considering we use the same player object
 we used earlier
-
+```javascript
 if(isVertiBorder(player)){
 
 // do something
 
 }
-
+```
 
 It detects if the y position of the
 player is <=0
