@@ -11,6 +11,7 @@ Considering we use the same game object from the beginning
 ### Note : if you want to specify your fps
 Use game.fps = the number of your choice.
 
+```javascript
 game.fps = 15
 
 // this is game loop
@@ -23,7 +24,7 @@ game.drawGame = function(){
 
 
 
-If not use it like that
+//If not use it like that
 
 
 
@@ -33,6 +34,7 @@ game.drawGame = function(){
 
 }
 
+```
 
 ### Good to know
 no need to use clear 
