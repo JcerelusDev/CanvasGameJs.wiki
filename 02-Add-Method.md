@@ -7,9 +7,10 @@
 const game = new Stage();
 
 game.add(game.stage);
+```
 
 ### How to set the width and height of the stage
-
+```javascript
 var gW = game.stage.width = 400
 
 var gH = game.stage.width = 400
