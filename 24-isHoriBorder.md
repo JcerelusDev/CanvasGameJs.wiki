@@ -16,13 +16,13 @@ in x axis
 
 Considering we use the same player object
 we used earlier
-
+```javascript
 if(isHoriBorder(player)){
 
 // do something
 
 }
-
+```
 
 It detects if the x position of the
 player is <=0 or 
