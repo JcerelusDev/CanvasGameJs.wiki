@@ -6,7 +6,7 @@ between circle and rectangle or
  
 
 ### Example :
-
+```javascript
 var myCircle = new Circle(30,120,20,10,10,"red")
 
 
@@ -18,3 +18,4 @@ if(isOverlap(myCircle,myRect)){
 // do something
 
 }
+```
