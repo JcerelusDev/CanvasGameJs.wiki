@@ -11,6 +11,6 @@ the game with one line of code
 first you have to hold it in a
 variable so that you can use it
 later 
-
+```javascript
 var yourSoundVariable =  new playSound("yoursound.mp3")
-
+```
