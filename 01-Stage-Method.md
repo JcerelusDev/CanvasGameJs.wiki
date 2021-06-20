@@ -26,8 +26,7 @@ you don't need the canvas tag in your html file.
 ### you need to declare a variable to hold the game object.
 
 ## Example :
-```
-JavaScript
+```javaScript
  const game = new Stage();
 ```
 
