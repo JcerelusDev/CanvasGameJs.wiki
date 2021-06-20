@@ -2,7 +2,7 @@
 The Rect method is use to draw square or rectangle.
 
 ### Example :
-
+```javascript
 var player = {
 x : 50,
 y :120,
@@ -14,4 +14,5 @@ color : "blue"
 rectColor(player.color)
 
 Rect(player.x,player.y,player.w,player.h)
+```
 
