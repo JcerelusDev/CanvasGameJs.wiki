@@ -8,7 +8,7 @@ gW is canvas width
 
 gH is canvas height.
 
-### You can use it if you don't want to use the library game loop, but you better use the Library game loop.
+### You can use it if you don't want to use the library game loop, but you'd better use the Library game loop.
 
 
 With the library game loop
