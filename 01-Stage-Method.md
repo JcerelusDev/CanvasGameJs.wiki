@@ -27,7 +27,7 @@ you don't need the canvas tag in your html file.
 
 ## Example :
 
-### const game = new Stage();
+ const game = new Stage();
 
 
 This allows you to initialize the main game
