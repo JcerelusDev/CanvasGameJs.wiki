@@ -9,6 +9,7 @@ Sprite(x,y,w,h,vx,vy,color,id)
 
 
 var player = new Sprite(30,40,32,32,10,10,"red","player")
+```
 
 ### code explaination
 x = 30 // x position of the player
