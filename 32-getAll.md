@@ -20,7 +20,7 @@ if we have :
 
 normally you use 
 ```javascript
-var btn = document.querySelector All(".link")
+var btn = document.querySelectorAll(".link")
 
 // but with the getAll Method it is :
 
