@@ -16,10 +16,6 @@ if we have :
 
 normally you use 
 ```javascript
-var btn = document.getElementById("btn")
-
-//but with the getAll method it is :
-
 var btn = getAll(".btn")
 ```
 
