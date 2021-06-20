@@ -2,7 +2,9 @@
 clear is used to clear the canvas every frame per second
 
 ### Example :
+```javascript
 clear(0,0,gW,gH)
+```
 
 gW is canvas width
 
