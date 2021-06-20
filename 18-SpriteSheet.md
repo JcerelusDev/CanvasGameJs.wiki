@@ -4,6 +4,10 @@ To use the SpriteSheet method you
 hold it in a variable
 
 ### Example :
+
+SpriteSheet(col,row,sw,sh,x,y,w,h,vx,vy,color,id)
+
+
 var player = new Sprite(0,3,51,71,30,40,32,32,10,10,"player")
 
 then player.image.src ="playerSpriteSheet.png"
