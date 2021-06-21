@@ -1,4 +1,4 @@
-# What is isVertiBorder method
+## What is isVertiBorder method
 
 That method is used to detect wether 
 any character on the screen is
