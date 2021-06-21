@@ -1,5 +1,5 @@
 # How to use the drawGame method
-#####The drawGame is the game loop.
+#### The drawGame is the game loop.
 It is responsible to display everything that you draw onto the stage.
 
 You can use it as it is by default it is (30 fps) 
