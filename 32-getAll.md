@@ -1,4 +1,4 @@
-# How to use the getAll method
+## How to use the getAll method
 
 The get method is used 
 for dom manipulation
