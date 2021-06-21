@@ -1,4 +1,4 @@
-# How to use strokeColor
+## How to use strokeColor
 
 ### Example :
 ```javascript
