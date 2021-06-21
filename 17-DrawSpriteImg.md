@@ -1,4 +1,4 @@
-# How to use the drawSpriteImg method
+## How to use the drawSpriteImg method
 
 To use drawSpriteImg, there is something you need to change
 in your sprite object.
