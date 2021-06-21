@@ -1,4 +1,4 @@
-# How to use the Rect Method ?
+## How to use the Rect Method ?
 The Rect method is use to draw square or rectangle.
 
 ### Example :
