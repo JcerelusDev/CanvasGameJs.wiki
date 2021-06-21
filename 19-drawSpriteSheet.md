@@ -1,4 +1,4 @@
-# How to use the drawSpriteSheet method
+## How to use the drawSpriteSheet method
 
 it is simple just grab you player object
 ```javascript
