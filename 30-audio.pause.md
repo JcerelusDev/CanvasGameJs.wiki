@@ -1,4 +1,4 @@
-# How to use audio.pause method
+## How to use audio.pause method
 
 First of all what is that method
 
