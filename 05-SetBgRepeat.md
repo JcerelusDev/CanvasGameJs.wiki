@@ -1,4 +1,4 @@
-# How to use setBgRepeat
+## How to use setBgRepeat
 
 Considering we using the same game object
 
