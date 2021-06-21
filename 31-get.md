@@ -1,4 +1,4 @@
-# How to use the get method
+## How to use the get method
 
 The get method is used 
 for dom manipulation
