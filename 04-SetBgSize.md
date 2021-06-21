@@ -1,4 +1,4 @@
-# How to use setBgSize
+## How to use setBgSize
 
 Considering we using the same game object
 
