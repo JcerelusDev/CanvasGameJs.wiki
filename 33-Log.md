@@ -1,4 +1,4 @@
-# What is the log variable
+## What is the log variable
 
 The log variable is a short cut for console.log
 
