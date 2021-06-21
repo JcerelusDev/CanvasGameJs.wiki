@@ -1,4 +1,4 @@
-# How to use isOverlap method
+## How to use isOverlap method
 
 That method is used to detect collision
 between circle and rectangle or
