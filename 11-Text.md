@@ -1,4 +1,4 @@
-# How to use the Text Method
+## How to use the Text Method
 the Text Method allows you to draw text on the stage.
 
 ###  Example :
