@@ -1,4 +1,4 @@
- What is isHoriBorder method
+ ## What is isHoriBorder method
 
 That method is used to detect wether 
 any character on the screen is
