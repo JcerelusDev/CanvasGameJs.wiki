@@ -1,4 +1,4 @@
-# rectColor method is to set color for rectangle or square
+## rectColor method is to set color for rectangle or square
 
 ### Example
 ```javascript
