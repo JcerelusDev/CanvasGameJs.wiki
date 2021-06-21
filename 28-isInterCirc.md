@@ -1,4 +1,4 @@
-# How to use  isInterCirc method
+## How to use  isInterCirc method
 
 This method is used to detect collision between 
 two circles
