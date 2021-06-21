@@ -1,7 +1,7 @@
 ## How to use drawCirc method
 
 To use that method you only have to grab 
-the object you like below
+the circle object you wish to draw
 
 
 ### Example :
