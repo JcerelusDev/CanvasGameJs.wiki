@@ -1,4 +1,4 @@
-# How to use the drawGame method
+## How to use the drawGame method
 #### The drawGame is the game loop.
 It is responsible to display everything that you draw onto the stage.
 
