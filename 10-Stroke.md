@@ -1,4 +1,4 @@
-# How to use the Stroke Method ?
+## How to use the Stroke Method ?
 The Stroke method is use to draw stroke square or rectangle.
 
 ### Example :
