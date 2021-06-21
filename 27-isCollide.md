@@ -1,4 +1,4 @@
-# How to use isCollide method
+## How to use isCollide method
 
 //this is for AABB Collision
 
