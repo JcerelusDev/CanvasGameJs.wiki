@@ -1,4 +1,4 @@
-# How to use playSound method
+## How to use playSound method
 
 First of all what is that method
 
