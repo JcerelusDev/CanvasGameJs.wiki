@@ -1,4 +1,4 @@
-# How to use setGravity method
+## How to use setGravity method
 You just pick the object you
 wish to apply gravity to it
 
