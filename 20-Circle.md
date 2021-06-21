@@ -30,11 +30,3 @@ color = "red"
 id = "circ" // id is optional
 
 
-# How to use the drawCirc method
-
-To use that method you only have to grab 
-the object you like below
-
-### Example :
-
-myCirc.drawCirc(myCirc.x,myCirc.y,myCirc.r)
