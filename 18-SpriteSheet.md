@@ -1,4 +1,4 @@
-# How to use the SpriteSheet object
+## How to use the SpriteSheet object
 
 To use the SpriteSheet method you
 hold it in a variable
