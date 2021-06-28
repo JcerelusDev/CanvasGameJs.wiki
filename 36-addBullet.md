@@ -34,3 +34,16 @@ var b = bullet[i]
 b.x+=5 or b.x-=5 // depending on your player direction
 }
 
+#### To prevent the bullet from coming back do this everytime you switch direction
+
+```javascript
+for(var i = 0; i < player.bullet.length; i++){
+player.bullet.splice(i,player.bullet.length)
+
+/*this will empty your bullet array and start over
+
+do it in your left command and right command.
+*/
+
+}
+
