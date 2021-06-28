@@ -33,6 +33,7 @@ for(var i = 0; i < player.bullet.length; i++){
 var b = bullet[i]
 b.x+=5 or b.x-=5 // depending on your player direction
 }
+```
 
 #### To prevent the bullet from coming back do this everytime you switch direction
 
@@ -47,3 +48,4 @@ do it in your left command and right command.
 
 }
 
+```
