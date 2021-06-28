@@ -1,6 +1,6 @@
 # What is the addBullet method
 
-This method allow us to create player bullet and enemy bullet.
+This method allows us to create player bullet and enemy bullet.
 
 ### Example :
 
