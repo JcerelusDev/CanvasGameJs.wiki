@@ -13,6 +13,6 @@ color : "blue"
 
 rectColor(player.color)
 
-Rect()
+Rect(player.x,player.y,player.w,player.h)
 ```
 
