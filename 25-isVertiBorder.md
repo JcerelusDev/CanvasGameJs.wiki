@@ -33,7 +33,7 @@ player is <=0
  if it is >=canvas.height
 
 
-Or if you using a world bigger than your canvas
+If for some reasons you are using a world bigger than your canvas
 
 Example :
 ```javascript
