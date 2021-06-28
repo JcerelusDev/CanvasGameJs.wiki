@@ -24,3 +24,13 @@ color : red // color of the bullet
 The code above is just an example
 you can position your bullet ,give any color or using images as you wish.
 
+
+For the bullet to work you need
+to loop through it in the update function like that :
+
+```javascript
+for(var i = 0; i < player.bullet.length; i++){
+var b = bullet[i]
+b.x+=5 or b.x-=5 // depending on your player direction
+}
+
