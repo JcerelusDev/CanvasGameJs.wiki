@@ -1,4 +1,4 @@
-# What is the flip property
+### What is the flip property
 
 The flip property is used in case you have a sprite or spritesheet where the character facing only one direction.
 
