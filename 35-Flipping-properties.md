@@ -23,7 +23,7 @@ player.flipX = false
 ```
 
 
-To make the character facing Down
+To make the character facing up
 we need to flip in Y axis.
 
 Considering we are using the same player object
