@@ -16,5 +16,5 @@ we use image because we wish to draw image, but we still call
 
 ### Example :
 ```javascript
-player.drawSprite(player.image,player.x,player.y,player.w,player.h)
+player.drawSprite()
 ```
