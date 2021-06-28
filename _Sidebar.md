@@ -33,4 +33,4 @@
 ### get()
 ### getAll()
 ### flipping properties
-### setCam property
+### setCam() 
