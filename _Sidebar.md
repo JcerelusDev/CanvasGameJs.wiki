@@ -34,3 +34,4 @@
 ### getAll()
 ### flipping properties
 ### setCam() 
+### addBullet
