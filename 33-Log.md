@@ -6,5 +6,5 @@ That means you don't have to write that long method.
 
 ### Example 
 ```javascript
-log("Hello World ! ").
+log("Hello World ! ");
 ```
