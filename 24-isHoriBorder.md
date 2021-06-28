@@ -17,7 +17,7 @@ in x axis
 Considering we use the same player object
 we used earlier
 ```javascript
-if(isHoriBorder(player)){
+if(isHoriBorder(player,game.stage)){
 
 // do something
 
@@ -29,3 +29,22 @@ player is <=0 or
 
 if it is  >=canvas.width 
 .
+
+Or if you using a world bigger than your canvas
+
+Example :
+```javascript
+var world = {
+x:0,
+y:0,
+width: 3000,
+height :3000
+}
+
+if(isHoriBorder(player,world)){
+
+// do something
+
+}
+```
+
