@@ -34,14 +34,12 @@ Or if you using a world bigger than your canvas
 
 Example :
 ```javascript
-var world = {
-x:0,
-y:0,
-width: 3000,
-height :3000
-}
+var world = new Sprite(0,0,3000,3000,0,0);
+world.image.sr="yourImage.jpg";
 
-if(isHoriBorder(player,world)){
+
+The code will be
+if(game.isHoriBorder(player,world)){
 
 // do something
 
