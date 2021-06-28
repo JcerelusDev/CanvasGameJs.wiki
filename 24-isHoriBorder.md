@@ -27,10 +27,9 @@ if(isHoriBorder(player,game.stage)){
 It detects if the x position of the
 player is <=0 or 
 
-if it is  >=canvas.width 
-.
+if it is  >=canvas.width .
 
-Or if you using a world bigger than your canvas
+If for some reasons you using a world bigger than your canvas
 
 Example :
 ```javascript
