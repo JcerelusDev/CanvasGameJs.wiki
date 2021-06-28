@@ -29,7 +29,7 @@ player is <=0 or
 
 if it is  >=canvas.width .
 
-If for some reasons you using a world bigger than your canvas
+If for some reasons you are using a world bigger than your canvas
 
 Example :
 ```javascript
