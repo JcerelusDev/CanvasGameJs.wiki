@@ -32,3 +32,5 @@
 ### audio.pause()
 ### get()
 ### getAll()
+### flipping properties
+### setCam property
