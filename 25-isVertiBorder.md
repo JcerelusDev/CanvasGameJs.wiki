@@ -32,3 +32,20 @@ player is <=0
  
  if it is >=canvas.height
 
+
+Or if you using a world bigger than your canvas
+
+Example :
+```javascript
+var world = new Sprite(0,0,3000,3000,0,0);
+world.image.sr="yourImage.jpg";
+
+
+The code will be
+if(game.isHoriBorder(player,world)){
+
+// do something
+
+}
+```
+
