@@ -3,17 +3,19 @@ the Text Method allows you to draw text on the stage.
 
 ###  Example :
 ```javascript
-Text("red","22px","verdana","Hello World",100,230)
+Text("white","italic","22px","courier","Hello World",-110,-30)
 ```
 
 1 color
 
-2 size in pixel
+2 fontstyle
 
-3 font-family
+3 size in pixel
 
-4 the text or variable representing a text
+4 font-family
 
-5 xPosition of the text
+5 the text or variable representing a text
 
-6 yPosition of the text
+6 xPosition of the text
+
+7 yPosition of the text
