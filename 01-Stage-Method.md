@@ -1,4 +1,4 @@
-## How to use canvasgame.js
+## How to use canvasGameJs
 you don't need the canvas tag in your html file.
 
 
