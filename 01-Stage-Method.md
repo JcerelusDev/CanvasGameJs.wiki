@@ -34,7 +34,7 @@ This allows you to initialize the main game
 object.
 
 ### Important :
-After you initialize the game object. You have to set those two important function  :
+After you initialize the game object. You have to set those two important funcions  :
 ```javascript
 game.drawGame = function(){
 //learn those method later on
@@ -45,7 +45,7 @@ game.update = function(){
 }
 ```
 
-Put them in the bottom of the page not close to the game object.
+Put them in the bottom of your js file not close to the game object.
 
  Like that
 ```javascript
