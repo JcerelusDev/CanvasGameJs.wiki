@@ -14,7 +14,7 @@ you don't need the canvas tag in your html file.
 
  &lt;body &gt;
 
-   &lt;script src="https://cdnjsdelivr.net/gh/JcerelusDev/canvasGame01/src/canvas-game.min.js" &gt; &lt;/script &gt;
+   &lt;script src="https://cdnjsdelivr.net/gh/JcerelusDev/canvasGame01/Js/canvas-game.min.js" &gt; &lt;/script &gt;
 
 &lt;/body &gt;
 
