@@ -14,7 +14,7 @@ you don't need the canvas tag in your html file.
 
  &lt;body &gt;
 
-   &lt;script src="https://cdnjsdelivr.net/gh/JcerelusDev/canvasGame01/src/canvasgame.js" &gt; &lt;/script &gt;
+   &lt;script src="https://cdnjsdelivr.net/gh/JcerelusDev/canvasGame01/src/canvas-game.min.js" &gt; &lt;/script &gt;
 
 &lt;/body &gt;
 
@@ -22,7 +22,7 @@ you don't need the canvas tag in your html file.
 
 
 
-## How to use Stage()
+### How to use Stage()
 ### you need to declare a variable to hold the game object.
 
 ## Example :
