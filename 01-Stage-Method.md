@@ -45,3 +45,26 @@ game.update = function(){
 }
 ```
 
+Put them in the bottom of the page not close to the game object.
+
+ Like that
+```javascript
+const game = new Stage()
+/* other lines of code go
+--------------------
+---------------------
+----------------------
+
+Then 
+*/
+game.drawGame = function(){
+//learn those method later on
+}
+
+game.update = function(){
+//learn those method later on
+}
+
+```
+
+
