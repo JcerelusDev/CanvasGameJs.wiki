@@ -11,7 +11,6 @@
 ### Rect()
 ### Stroke()
 ### Text()
-### clear()
 ### drawGame()
 ### update()
 ### Sprite()
@@ -36,3 +35,4 @@
 ### setCam() 
 ### addBullet
 ### kill()
+### rotate 
