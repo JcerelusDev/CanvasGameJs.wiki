@@ -5,7 +5,9 @@ The rotate  methode is used to rotate  sprites like :
 
 ##### It is devided into three methods :
 1.- SpriteRot()
+
 2.- SpriteImgRot()
+
 3.- SpriteSheetRot()
 
 ##### Good to know : 
@@ -25,7 +27,7 @@ var square = new Sprite(40,150,32,32,10,10,"blue")
 
 
 game.drawGame = function(){
-square.spriteRot()
+square.SpriteRot()
 
 }
 
@@ -42,7 +44,7 @@ player.image.src="yourImage.png"
 
 
 game.drawGame = function(){
-player.spriteImgRot()
+player.SpriteImgRot()
 
 }
 
@@ -59,7 +61,7 @@ player.image.src="yourImage.png"
 
 
 game.drawGame = function(){
-player.spriteSheetRot()
+player.SpriteSheetRot()
 
 }
 
