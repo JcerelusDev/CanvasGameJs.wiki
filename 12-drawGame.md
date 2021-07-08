@@ -37,7 +37,7 @@ game.drawGame = function(){
 ```
 
 ### Good to know
-no need to use to clear the canvas 
+no need  to clear the canvas 
 and no need to use requestAnimationFrame
 
 
