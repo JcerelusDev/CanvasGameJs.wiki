@@ -19,3 +19,11 @@ Text("white","italic","22px","courier","Hello World",-110,-30)
 6 xPosition of the text
 
 7 yPosition of the text
+
+##### Goood to know :
+fontstyle doesn't have to be Italic, it depends on you.
+
+```javascript
+Text("white","normal","22px","courier","Hello World",-110,-30)
+```
+
