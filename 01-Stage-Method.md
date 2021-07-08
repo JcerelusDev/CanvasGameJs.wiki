@@ -50,7 +50,7 @@ Put them in the bottom of your js file not close to the game object else they wo
  Like that
 ```javascript
 const game = new Stage()
-/* other lines of code go
+/* other lines of code 
 --------------------
 ---------------------
 ----------------------
