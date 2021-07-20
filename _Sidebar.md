@@ -18,6 +18,7 @@
 ### drawSpriteImg()
 ### SpriteSheet()
 ### drawSpriteSheet()
+### rotation
 ### Circle()
 ### drawCirc()
 ### setGravity()
@@ -35,4 +36,3 @@
 ### setCam() 
 ### addBullet
 ### kill()
-### rotate 
