@@ -21,7 +21,7 @@ automatically do the drawing for you.
 ##### Example with SpriteRot() :
 considering we use the same game object
 
-```javasript
+```javascript
 var square = new Sprite(40,150,32,32,10,10,"blue")
 
 
@@ -30,15 +30,13 @@ game.drawGame = function(){
 square.SpriteRot()
 
 }
-
-
 ```
 
 
 ##### Example with SpriteImgRot() :
 considering we use the same game object
 
-```javasript
+```javascript
 var player = new Sprite(40,150,32,32,10,10)
 player.image.src="yourImage.png"
 
@@ -55,7 +53,7 @@ player.SpriteImgRot()
 ##### Example with SpriteSheetRot() :
 considering we use the same game object
 
-```javasript
+```javascript
 var player = new Sprite(0,2,96,96,40,150,32,32,10,10)
 player.image.src="yourImage.png"
 
