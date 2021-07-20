@@ -33,8 +33,6 @@ ex : 480/400 , cloumns = 5 , rows = 5
 sw = 480/5 => 96   and  sh = 400 /5 => 80
 
 
-
-row = 0 // 
 x = 30 // x position of the player
 
 y = 40 // y position of the player
