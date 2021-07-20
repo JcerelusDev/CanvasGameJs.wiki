@@ -19,9 +19,9 @@ col = 0 // first column of the spritesheet image // col value depends on you and
 
 row = 3 // third row of the spritesheet image // row value depends on you and your spriteSheet 
 
-sw = 51 // width  of each image from the spritesheet image // col depends on you and your spriteSheet 
+sw = 51 // width  of each image from the spritesheet image // sw depends on you and your spriteSheet 
 
-sh = 71 // height of each image from the spritesheet image // col depends on you and your spriteSheet 
+sh = 71 // height of each image from the spritesheet image // sh depends on you and your spriteSheet 
 
 #### To calculate sw  of a sprite from a spritesheet
  you have to divide the width of the spritesheet by the number of columns.
