@@ -34,5 +34,5 @@
 ### getAll()
 ### flipping properties
 ### setCam() 
-### addBullet
+### addBullet()
 ### kill()
