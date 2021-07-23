@@ -112,4 +112,4 @@ player.y+= player.vy
 }
 ```
 
-That code above is an example your rows could be different dependind on your spritesheet.
+That code above is an example your rows and columns could be different depending on your spritesheet.
