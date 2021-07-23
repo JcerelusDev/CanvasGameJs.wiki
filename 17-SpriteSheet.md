@@ -46,3 +46,70 @@ vx = 10 // vx stands for velocity x
 
 vy = 10 // vy stands for velocity y
 
+#### Spritesheet animation
+
+considering we have a spritesheet
+with 4 rows and 4 columns by row
+
+the first row and first col in a spritesheet always start by 0.
+
+imagine the first row look down = row 0
+imagine the third row look left = row 2
+imagine the second row look up = row 1
+imagine the fourth row look right = row 3
+
+
+
+```javascript
+var player = new SpriteSheet(0,3,80,76,110,300,32,32,10,10)
+
+function moveLeft(){
+player.col++
+player.row = 2
+
+if(player.col >=3){
+player.col = 0
+}
+
+player.x-= player.vx
+}
+
+
+function moveRight(){
+player.col++
+player.row = 3
+
+if(player.col >=3){
+player.col = 0
+}
+
+player.x+= player.vx
+
+}
+
+
+function moveUp(){
+player.col++
+player.row = 1
+
+if(player.col >=3){
+player.col = 0
+}
+
+
+player.y-= player.vy
+}
+
+function moveDown(){
+player.col++
+player.row = 0
+
+if(player.col >=3){
+player.col = 0
+}
+
+player.y+= player.vy
+}
+```
+
+That code above is an example your rows could be different dependind on your spritesheet.
