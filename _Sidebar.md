@@ -36,3 +36,4 @@
 ### setCam() 
 ### addBullet()
 ### kill()
+### stopAnimation()
