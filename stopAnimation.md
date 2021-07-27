@@ -1,4 +1,4 @@
-##### How to use stopAnimation method
+#### How to use stopAnimation method
 
 stopAnimation is easy to use, the when to use it, is up to you.
 That will depend on your logic.
