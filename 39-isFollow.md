@@ -21,6 +21,10 @@ depending on different type of enemy
 
 
  ```javascript
+/* in the update method do the following or you can use another function in order to keep your code clean and then call that function in the update method.
+
+*/
+
  for(var ene of enemies){
 
  var range = new Sprite(ene.x,ene.y,125,ene.h,0,0)
@@ -44,6 +48,9 @@ depending on different type of enemy
  
  ```javascript
 
+/* in the update method do the following or you can use another function in order to keep your code clean and then call that function in the update method.
+
+*/
  
  var range2 = new Sprite(yourBoss.x,yourBoss.y,125,yourBoss.h,0,0)
  /* yourBoss is not a special keyword
