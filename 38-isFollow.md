@@ -52,8 +52,8 @@ depending on different type of enemy
  
  // width : 125 is special don't change it
  
- range.x = ene.x-45 // this value -45 is special don't change it.
- if(isFollow(player,range,ene)){
+ range.x = yourBoss.x-45 // this value -45 is special don't change it.
+ if(isFollow(player,range,yourBoss)){
  return true
  }
  
