@@ -45,7 +45,7 @@ depending on different type of enemy
  ```javascript
 
  
- var range = new Sprite(yourBoss.x,yourBoss.y,125,yourBoss.h,0,0)
+ var range2 = new Sprite(yourBoss.x,yourBoss.y,125,yourBoss.h,0,0)
  /* yourBoss is not a special keyword
  it means you should use your boss variable name.
  */
@@ -53,7 +53,7 @@ depending on different type of enemy
  // width : 125 is special don't change it
  
  range.x = yourBoss.x-45 // this value -45 is special don't change it.
- if(isFollow(player,range,yourBoss)){
+ if(isFollow(player,range2,yourBoss)){
  return true
  }
  
