@@ -1,5 +1,5 @@
 ##### What is isFollow ?
-isFollow is method that allows enemies and boss 
+isFollow is a method that allows enemies and boss 
 to follow the player if the player is in their range.
 
 #### How to use isFollow
