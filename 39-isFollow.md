@@ -21,7 +21,12 @@ depending on different type of enemy
 
 
  ```javascript
-/* in the update method do the following or you can use another function in order to keep your code clean and then call that function in the update method.
+/* in the update method do 
+the following or you can use 
+another function in order 
+to keep your code clean 
+and then call that function 
+in the update method.
 
 */
 
@@ -48,7 +53,12 @@ depending on different type of enemy
  
  ```javascript
 
-/* in the update method do the following or you can use another function in order to keep your code clean and then call that function in the update method.
+/* in the update method do 
+the following or you can use 
+another function in order 
+to keep your code clean 
+and then call that function 
+in the update method.
 
 */
  
