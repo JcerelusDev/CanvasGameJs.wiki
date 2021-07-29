@@ -37,3 +37,4 @@
 ### addBullet()
 ### kill()
 ### stopAnimation()
+### isFollow
