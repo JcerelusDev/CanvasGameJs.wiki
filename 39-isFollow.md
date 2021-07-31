@@ -37,10 +37,17 @@ in the update method.
  // width : 125 is special don't change it
  
  range.x = ene.x-45 // this value -45 is special don't change it.
- if(isFollow(player,range,ene)){
- return true
- }
  
+if(isFollow(player,range,ene)){
+if(goLeft){
+ene.x-=ene.vx
+}
+
+if(goRight){
+ene.x+=3
+}
+
+}
  
  }
  
@@ -70,10 +77,16 @@ in the update method.
  // width : 125 is special don't change it
  
  range2.x = yourBoss.x-45 // this value -45 is special don't change it.
- if(isFollow(player,range2,yourBoss)){
- return true
- }
- 
+ if(isFollow(player,range2,box)){
+if(goLeft){
+box.x-=3
+}
+
+if(goRight){
+box.x+=3
+}
+
+}
  
 
  ```
