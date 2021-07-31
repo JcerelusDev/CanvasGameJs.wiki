@@ -16,7 +16,7 @@ And the second is to let a boss following the player if he is close to him.
 ###### goLeft and goRight 
 You are going to check each of them,then write your logic inside of each of them.
 
-##### Good to know :
+
 
  
 
