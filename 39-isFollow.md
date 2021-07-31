@@ -52,14 +52,14 @@ if(isFollow(player,range,ene)){
 if(goLeft){
 ene.x-=3
 // in case of a spritesheet
-ene.row = //to the number that looks to the left 
+ene.row = //to the index that looks to the left 
 
 }
 
 if(goRight){
 ene.x+=3
-// in case of spritesheet
-ene.row = //to the number that looks to the right. 
+// in case of a spritesheet
+ene.row = //to the index that looks to the right. 
 
 
 }
@@ -99,7 +99,7 @@ if(goLeft){
 box.x-=3
 
 // in case of a spritesheet
-ene.row = //to the number that looks to the left 
+ene.row = //to the index that looks to the left 
 
 }
 
@@ -107,7 +107,7 @@ if(goRight){
 box.x+=3
 
 // in case of a spritesheet
-ene.row = //to the number that looks to the right 
+ene.row = //to the index that looks to the right 
 
 }
 
