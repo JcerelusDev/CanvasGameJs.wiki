@@ -51,7 +51,7 @@ in the update method.
 if(isFollow(player,range,ene)){
 if(goLeft){
 ene.x-=3
-// in case of spritesheet
+// in case of a spritesheet
 ene.row = //to the number that looks to the left 
 
 }
@@ -97,10 +97,18 @@ in the update method.
  if(isFollow(player,range2,box)){
 if(goLeft){
 box.x-=3
+
+// in case of a spritesheet
+ene.row = //to the number that looks to the left 
+
 }
 
 if(goRight){
 box.x+=3
+
+// in case of a spritesheet
+ene.row = //to the number that looks to the right 
+
 }
 
 }
