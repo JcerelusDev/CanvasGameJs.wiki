@@ -6,8 +6,15 @@ to follow the player if the player is in their range.
  there are 2 ways possible to use
  that method .
  
- The first one is to nake each enemy to follow
- the player if it is near them.
+ The first one is to allow each enemy to follow
+ the player if it is close to them.
+
+And the second is to let a boss following the player if it is close to to him.
+
+#### There are two special variables :
+
+###### goLeft and goRight 
+You are going to check each of them,then right your logic inside of each of them.
  
 
 ##### considering we have an array of enemies
