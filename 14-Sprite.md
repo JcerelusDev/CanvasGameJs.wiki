@@ -8,7 +8,7 @@ hold it in a variable
 Sprite(x,y,w,h,vx,vy,color,id)
 
 
-var player = new Sprite(30,40,32,32,10,10,"red","player")
+var player = new Sprite(30,40,32,32,5,5,"red","player")
 ```
 
 ### code explaination
@@ -20,10 +20,11 @@ w = 32 // w stands for width
 
 h = 32 // h stands for height
 
-vx = 10 // vx stands for velocity x
+vx = 5 // vx stands for velocity x. It could be any number it depends on you
 
 
-vy = 10 // vy stands for velocity y
+
+vy = 5 // vy stands for velocity y. It could be any number it depends on you
 
 
 color = "red"
