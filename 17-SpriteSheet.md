@@ -41,10 +41,12 @@ w = 32 // w stands for width
 
 h = 32 // h stands for height
 
-vx = 10 // vx stands for velocity x
+vx = 10 // vx stands for velocity x. It could be any number it depends on you.
 
 
-vy = 10 // vy stands for velocity y
+
+vy = 10 // vy stands for velocity y. It could be any number it depends on you.
+
 
 #### Spritesheet animation
 
