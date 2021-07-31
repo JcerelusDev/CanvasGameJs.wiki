@@ -42,11 +42,11 @@ in the update method.
 
  for(var ene of enemies){
 
- var range = new Sprite(ene.x,ene.y,125,ene.h,0,0)
+ var range = new Sprite(ene.x-45,ene.y,125,ene.h,0,0)
  
  // width : 125 is special don't change it
  
- range.x = ene.x-45 // this value -45 is special don't change it.
+// the value -45 is special don't change it.
  
 if(isFollow(player,range,ene)){
 if(goLeft){
@@ -93,7 +93,8 @@ in the update method.
  
  // width : 125 is special don't change it
  
- range2.x = yourBoss.x-45 // this value -45 is special don't change it.
+  // the value -45 is special don't change it.
+
  if(isFollow(player,range2,box)){
 if(goLeft){
 box.x-=3
