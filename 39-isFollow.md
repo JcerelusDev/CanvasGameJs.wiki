@@ -7,9 +7,9 @@ to follow the player if the player is in their range.
  that method .
  
  The first one is to allow each enemy to follow
- the player if it is close to them.
+ the player if he is close to them.
 
-And the second is to let a boss following the player if it is close to him.
+And the second is to let a boss following the player if he is close to him.
 
 #### There are two special variables :
 
