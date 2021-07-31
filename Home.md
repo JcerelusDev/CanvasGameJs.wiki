@@ -1,6 +1,6 @@
 ## Welcome to the canvasGameJS wiki!
 
-CanvasGameJs is a simple canvas based game library.
+CanvasGameJs is a simple canvas 2d game library.
 
 It's been created to help developer develop game as fast as possible.
 
