@@ -50,7 +50,7 @@ in the update method.
  
 if(isFollow(player,range,ene)){
 if(goLeft){
-ene.x-=ene.vx
+ene.x-=3
 // in case of spritesheet
 ene.row = //to the number that looks to the left 
 
