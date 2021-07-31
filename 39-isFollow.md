@@ -40,6 +40,8 @@ in the update method.
 
 */
 
+game.update = function(){
+
  for(var ene of enemies){
 
  var range = new Sprite(ene.x-45,ene.y,125,ene.h,0,0)
@@ -68,7 +70,7 @@ ene.row = //to the index that looks to the right.
  
  }
  
- 
+ }
  
  ```
 
@@ -86,6 +88,8 @@ in the update method.
 
 */
  
+game.update = function(){
+
  var range2 = new Sprite(yourBoss.x,yourBoss.y,125,yourBoss.h,0,0)
  /* yourBoss is not a special keyword
  it means you should use your boss variable name.
@@ -114,6 +118,7 @@ ene.row = //to the index that looks to the right
 
 }
  
+}
 
  ```
  
