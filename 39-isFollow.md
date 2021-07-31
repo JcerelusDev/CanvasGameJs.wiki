@@ -14,10 +14,13 @@ And the second is to let a boss following the player if it is close to to him.
 #### There are two special variables :
 
 ###### goLeft and goRight 
-You are going to check each of them,then right your logic inside of each of them.
+You are going to check each of them,then write your logic inside of each of them.
+
+##### Good to know :
+
  
 
-##### considering we have an array of enemies
+#### considering we have an array of enemies
  we need to loop for each enemy
  
  range is not a key word but,
@@ -48,10 +51,17 @@ in the update method.
 if(isFollow(player,range,ene)){
 if(goLeft){
 ene.x-=ene.vx
+// in case of spritesheet
+ene.row = //to the number that looks to the left 
+
 }
 
 if(goRight){
 ene.x+=3
+// in case of spritesheet
+ene.row = //to the number that looks to the right. 
+
+
 }
 
 }
@@ -98,4 +108,5 @@ box.x+=3
 
  ```
  
- 
+ For the time being isFollow only works on X axis.
+Meaning the enemy can only follow you from left to right and from right to left.
