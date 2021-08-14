@@ -1,5 +1,5 @@
 ## How to use canvasGameJs
-you don't need the canvas tag in your html file.
+you don't need the canvas (Element) in your html file.
 
 
 &lt;!DOCTYPE html&gt;
