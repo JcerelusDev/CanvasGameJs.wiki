@@ -37,11 +37,11 @@ object.
 After you initialize the game object. You have to set those two important functions  :
 ```javascript
 game.drawGame = function(){
-//learn those method later on
+//learn that method later on
 }
 
 game.update = function(){
-//learn those method later on
+//learn that method later on
 }
 ```
 
