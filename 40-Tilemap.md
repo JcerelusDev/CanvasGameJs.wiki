@@ -37,7 +37,7 @@ tile image index.
  
  Example : terrain.png to terrain32.png , like you will notice it's 32×32
  
- ###### 5.- Create the grid
+ ##### 5.- Create the grid
  
  ```javascript
  const  grid  = new createGrid(gap,gW,gH,color)
@@ -82,7 +82,7 @@ tile image index.
  
  ```
  
-###### 6.- In drawGame do the following :
+##### 6.- In drawGame do the following :
  ```javascript
  //example of image tileset32.png
  
