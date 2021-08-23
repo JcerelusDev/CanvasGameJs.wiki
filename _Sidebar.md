@@ -38,3 +38,4 @@
 ### kill()
 ### stopAnimation()
 ### isFollow
+### Tilemap and grid system
