@@ -5,16 +5,15 @@ a tilesheet or tileset.
 To be able to know each tile index you need a grid system with numbers as 
 tile image index.
 
-##### How to create a grid system using this library :
+#### How to create a grid system using this library :
 
-###### 1.- Create an HTML file that is not part of the game.
+##### 1.- Create an HTML file that is not part of the game.
  
-###### 2.- Link the library to that file.
+##### 2.- Link the library to that file.
  
-###### 3.- Inside of that html file  write your javascript codd, brcause there's no need for an external
- js for that simple stuff.
+##### 3.- Inside of that html file  write your javascript code, because there's no need for an external js for that simple stuff.
  
-###### 4.- Initiate the game object
+##### 4.- Initiate the game object
  ```javascript
  const game = new Stage()
  game.add(game.stage)
@@ -24,19 +23,19 @@ tile image index.
  
  ```
  
- ###### Important : 
+ ##### Important : 
  If the tileset was created by you, you already it's tile image
- resolution like : 8*8 ; 16*16 ; 32*32 ; 64*64 and so on,
+ resolution like : 8×8 ; 16×16 ; 32×32 ; 64×64 and so on,
  
  in case it's been downloaded you have to the tile image resolution.
- If it is : 8*8 ; 16*16 ; 32*32 ; 64*64 and so on,
+ If it is : 8×8 ; 16×16 ; 32×32 ; 64×64 and so on,
  you always see that info before you download a tileset .
  
  Best practice to remember tileset resolution by tile image is to 
  rename your tileset before you download it.
  
  
- Example : terrain.png to terrain32.png , like you will notice it's 32*32
+ Example : terrain.png to terrain32.png , like you will notice it's 32×32
  
  ###### 5.- Create the grid
  
