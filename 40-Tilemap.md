@@ -86,8 +86,9 @@ tile image index.
  ```javascript
  //example of image tileset32.png
  
-ctx.drawImage(tileIm,0,0,gW,gH) // variable tileIm should be create first ,you already know how to do that
+ // variable tileIm should be create first ,you already know how to do that
 game.drawGame = function(){
+ctx.drawImage(tileIm,0,0,gW,gH)
 grid.drawGrid()
 gridNumber.show()
 
