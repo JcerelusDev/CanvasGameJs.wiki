@@ -11,7 +11,7 @@ and rendering the map on the stage.
 
 2.- a name for the image
 
-3.- the tiledwidth : 16, 32, 64 and do on you can see that
+3.- the tiledwidth : 16, 32, 64 and so on you can see that
 in your json file.
 
 
