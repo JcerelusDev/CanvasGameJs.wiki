@@ -39,3 +39,4 @@
 ### stopAnimation()
 ### isFollow
 ### Tilemap and grid system
+### Tiled Editor map  support
