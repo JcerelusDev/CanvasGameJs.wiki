@@ -18,7 +18,7 @@ in your json file.
 2) You need to use that constructor :
  
  ```javascript
- new tiledMap(url,"namefor the mage",size)
+ new tiledMap(url,"name for the mage",size)
 ```
 
 3) load the map 
