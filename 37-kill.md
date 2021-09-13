@@ -9,7 +9,7 @@ The kill method has 2 arguments :
 
 1.- first arg for the array of objects.
 
-2.- for the specific index of one object.
+2.- 2nd arg for the specific index of one object.
 
 ### Example :
 
