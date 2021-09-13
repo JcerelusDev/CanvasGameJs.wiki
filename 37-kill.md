@@ -6,6 +6,7 @@ one item from an array of items.
 For example if a bullet touch a specific enemy you can remove that enemy & the bullet in the scene by using
 The kill method.
 The kill method has 2 arguments :
+
 1.- first arg for the array of objects.
 2.- for the specific index of one object.
 
