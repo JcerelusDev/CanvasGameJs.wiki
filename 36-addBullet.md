@@ -67,7 +67,7 @@ b.y+= 5 or b.y -= 5
 
 ```javascript
 for(var i = 0; i < player.bullet.length; i++){
-player.bullet.splice(i,player.bullet.length)
+player.bullet.splice(player.bullet.length,i)
 
 /*this will empty your bullet array and start over
 
