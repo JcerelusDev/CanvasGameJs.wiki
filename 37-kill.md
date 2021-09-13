@@ -5,6 +5,9 @@ one item from an array of items.
 
 For example if a bullet touch a specific enemy you can remove that enemy & the bullet in the scene by using
 The kill method.
+The kill method has 2 arguments :
+1.- first arg for the array of objects.
+2.- for the specific index of one object.
 
 ### Example :
 
@@ -14,8 +17,8 @@ for(var i = 0; i < enemies.length; i++){
 for(var j = 0; j < player.bullet.length; j++){
 
 if(isCollide(enemies[i],player.bullet[j])){
-kill(enemies);
-kill(player.bullet);
+kill(enemies,i);
+kill(player.bullet,j);
 
 }
 
@@ -25,5 +28,5 @@ kill(player.bullet);
 
 That code above is an example you can use it as you wish once you follow the correct rule.
 
-Kill(your array of object);
+Kill(your array of object,index);
 
