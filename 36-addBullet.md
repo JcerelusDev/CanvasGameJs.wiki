@@ -56,7 +56,10 @@ to loop through it in the update function like that :
 ```javascript
 for(var i = 0; i < player.bullet.length; i++){
 var b = bullet[i]
-b.x+=5 or b.x-=5 // depending on your player direction
+b.x+=5 or b.x-=5 or
+
+b.y+= 5 or b.y -= 5 
+// depending on your player direction
 }
 ```
 
