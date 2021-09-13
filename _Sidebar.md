@@ -35,6 +35,7 @@
 ### flipping properties
 ### setCam() 
 ### addBullet()
+### addBulletIm()
 ### kill()
 ### stopAnimation()
 ### isFollow
