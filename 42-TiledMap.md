@@ -59,6 +59,7 @@ if(loader){
 ##### How to handle collision detection if we use object layer in tiled
 
 You have to use :
+
 tiledCollider() method to test
 collision between the player and
 a tiled object.
