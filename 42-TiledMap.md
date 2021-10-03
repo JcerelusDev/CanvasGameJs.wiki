@@ -62,7 +62,7 @@ You have to use :
 
 tiledCollider()  method to detect
 collision between the player and
-a tiled object.
+a tiled object layer.
 
 
 ###### Example with code
