@@ -1,5 +1,5 @@
 ### How to use the setBg Method
-setBg is used to set the background color or image of the canvas.
+setBg is used to set the background color or background-image of the canvas.
 
 ### Example :
 ```javascript
