@@ -42,7 +42,7 @@ world.image.sr="yourImage.jpg";
 
 
 The code will be
-if(game.isHoriBorder(player,world)){
+if(game.isVertiBorder(player,world)){
 
 // do something
 
