@@ -24,7 +24,7 @@ tile image index.
  ```
  
  ##### Important : 
- If the tileset was created by you, you already it's tile image
+ If the tileset was created by you, you already knew  it's tile image
  resolution like : 8×8 ; 16×16 ; 32×32 ; 64×64 and so on,
  
  in case it's been downloaded you have to the tile image resolution.
