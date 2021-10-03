@@ -58,11 +58,10 @@ if(loader){
 
 ##### How to handle collision detection if we use object layer in tiled
 
-There are two methods :
-
-1) tiledCollider()
-
-2) checkTiledCollision()
+You have to use :
+tiledCollider() method to test
+collision between the player and
+a tiled object.
 
 
 ###### Example with code
@@ -89,7 +88,8 @@ where my objects layers is at layers index 3
 i loop through it and use if there is a collision between the player and any object
 in the map, if true write your collision response
 
-finally you just have to call the checkTiledCollision in your player 
+finally you just have to call the checkTiledCollision()
+ in your player 
 controller function 
 
 left, right,down,up
