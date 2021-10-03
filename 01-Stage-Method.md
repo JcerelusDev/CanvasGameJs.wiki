@@ -45,7 +45,8 @@ game.update = function(){
 }
 ```
 
-Put them in the bottom of your js file not close to the game object else they would be undefined.
+Put them in the bottom of your js file not close to the game object.
+If you dont declare them ,they will be undefined and break your game.
 
  Like that
 ```javascript
