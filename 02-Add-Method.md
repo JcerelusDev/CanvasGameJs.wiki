@@ -13,7 +13,7 @@ game.add(game.stage);
 ```javascript
 game.stage.width = 400
 
- game.stage.width = 400
+ game.stage.height = 400
 ```
 the value depends on you
 
