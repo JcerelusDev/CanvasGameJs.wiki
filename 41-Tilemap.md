@@ -27,7 +27,7 @@ tile image index.
  If the tileset was created by you, you already knew  it's tile image
  resolution like : 8×8 ; 16×16 ; 32×32 ; 64×64 and so on,
  
- in case it's been downloaded you have to the tile image resolution.
+ in case it's been downloaded you have to know the tile image resolution.
  If it is : 8×8 ; 16×16 ; 32×32 ; 64×64 and so on,
  you always see that info before you download a tileset .
  
