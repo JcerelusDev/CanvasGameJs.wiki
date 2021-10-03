@@ -60,7 +60,7 @@ if(loader){
 
 You have to use :
 
-tiledCollider() method to test
+tiledCollider()  method to detect
 collision between the player and
 a tiled object.
 
