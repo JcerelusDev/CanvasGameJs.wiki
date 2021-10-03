@@ -24,7 +24,8 @@ game.drawGame = function(){
 
 
 
-/*If don't want to use a custom fps don't use game.fps.
+/*If don't want to use a custom
+ fps don't use game.fps
 Just do the following : */
 
 game.drawGame = function(){
