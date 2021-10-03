@@ -5,7 +5,7 @@ hold it in a variable
 
 ### Example :
 ```javascript
-SpriteSheet(col,row,sw,sh,x,y,w,h,vx,vy,color,id)
+SpriteSheet(col,row,sw,sh,x,y,w,h,vx,vy,id)
 
 
 var player = new SpriteSheet(0,3,51,71,30,40,32,32,10,10,"player")
