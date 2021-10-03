@@ -28,4 +28,5 @@ vy = 5 // vy stands for velocity y. It could be any number it depends on you
 
 
 color = "red"
+
 id = "player" // id is optional
