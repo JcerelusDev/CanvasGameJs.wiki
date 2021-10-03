@@ -18,7 +18,7 @@ in y axis .
 Considering we use the same player object
 we used earlier
 ```javascript
-if(isVertiBorder(player)){
+if(isVertiBorder(player,game.stage)){
 
 // do something
 
