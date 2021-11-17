@@ -18,8 +18,8 @@ tile image index.
  const game = new Stage()
  game.add(game.stage)
  
- const gW = game.stage.width = the width of your tilset
-  const gH = game.stage.height = the height of your tilset
+ const gW = game.stage.width = the width of your tileset
+  const gH = game.stage.height = the height of your tileset
  
  ```
  
