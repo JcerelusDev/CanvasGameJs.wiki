@@ -87,7 +87,7 @@ Ex : you can declare a boolean variable
 
 ``` javascript
 var faceLeft = false
-In your left controller function do as follow : 
+/*In your left controller function do as follow : */
 
 function left(){
 faceLeft = true
@@ -98,7 +98,7 @@ faceLeft = false
 }
 
 
-In your update function do the following :
+/*In your update function do the following : */
 
 for(var i = 0; i < player.bullet.length; i++){
 var b = bullet[i]
