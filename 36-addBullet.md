@@ -77,3 +77,40 @@ do it in your left command and right command.
 }
 
 ```
+
+#### How To change bullet direction?
+
+###### Example :
+We want the the player to shoot to the (left or right) depending on the player direction
+
+Ex : you can declare a boolean variable
+
+``` javascript
+var faceLeft = false
+In your left controller function do as follow : 
+
+function left(){
+faceLeft = true
+}
+
+function right(){
+faceLeft = false
+}
+
+
+In your update function do the following :
+
+for(var i = 0; i < player.bullet.length; i++){
+var b = bullet[i]
+
+if(faceLeft){
+b.x-=5;
+}else{ // that means player facing right
+b.x+=5
+}
+
+}
+
+```
+
+
