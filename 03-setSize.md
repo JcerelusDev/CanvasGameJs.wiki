@@ -6,7 +6,8 @@ The setSize method is used to set the size of the canvas.
 const game = new Stage();
 game.add(game.stage);
 
+/* set the width and the height
 game.setSize(width,height);
-
+*/
 game.setSize(400,350);
 ```
