@@ -1,6 +1,7 @@
 ## CanvasGameJs
 ### Stage()
 ### add()
+### setSize()
 ### setBg()
 ### setBgSize()
 ### setBgRepeat()
