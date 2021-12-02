@@ -7,11 +7,11 @@ and rendering the map on the stage.
 
 1) the tiledMap class has three parameters :
 
-1.- the path = your map.json url
+| the path = your map.json url
 
-2.- a name for the image
+|| a name for the image
 
-3.- the tiledwidth : 16, 32, 64 and so on you can see that
+||| the tiledwidth : 16, 32, 64 and so on you can see that
 in your json file.
 
 
