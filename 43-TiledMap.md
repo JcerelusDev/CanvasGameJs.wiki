@@ -15,10 +15,10 @@ and rendering the map on the stage.
 in your json file.
 
 
-2) You need to use that constructor :
+2) You need to use that method :
  
  ```javascript
- new tiledMap(url,"name for the mage",size)
+ new tiledMap(url,"name for the image",size)
 ```
 
 3) load the map 
