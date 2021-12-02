@@ -36,14 +36,16 @@ object.
 ### Important :
 After you initialize the game object. You have to set those two important functions  :
 ```javascript
-game.drawGame = function(){
-//learn that method later on
-}
-
 game.update = function(){
 //learn that method later on
 }
 ```
+
+game.drawGame = function(){
+//learn that method later on
+}
+
+
 
 Put them in the bottom of your js file not close to the game object.
 If you dont declare them ,they will be undefined and break your game.
@@ -58,11 +60,11 @@ const game = new Stage()
 
 Then 
 */
-game.drawGame = function(){
+game.update = function(){
 //learn those method later on
 }
 
-game.update = function(){
+game.drawGame = function(){
 //learn those method later on
 }
 
