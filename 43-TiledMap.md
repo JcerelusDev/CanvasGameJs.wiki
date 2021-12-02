@@ -25,7 +25,12 @@ in your json file.
 
 4) renderlayers according to your needs
 
-5) Use if loader before you render the map :
+5) Use if(loader){
+
+} 
+
+before you render the map :
+
 loader is a boolean it will set to true once the
 map has finished the loading process.
 
