@@ -39,12 +39,12 @@ After you initialize the game object. You have to set those two important functi
 game.update = function(){
 //learn that method later on
 }
-```
+
 
 game.drawGame = function(){
 //learn that method later on
 }
-
+```
 
 
 Put them in the bottom of your js file not close to the game object.
