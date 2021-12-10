@@ -100,4 +100,37 @@ controller function
 
 left, right,down,up
 .
+checkTiledCollision is not a special function, this is just an example.
+
+##### How to draw  tiled object Layers ?
+
+There are 2 ways to accomplish that
+
+Example  :
+var map = new tiledMap("mymap.json","tileIm",16)
+ 
+ 1.- Inside of (if loader condition) do the following :
+
+```javascript
+map.RenderObjectsLayer()
+```
+You can decide to place the player behind object layers or in front of them
+depending on your drawing order.
+
+
+ 2.- Inside of (if loader condition) you can draw them by their (gid) value
+ that tiled editor give you in the json file .
+ That give you full control, so you can decide when you want  to draw 
+ a certain object , depending on your needs by using their gid value.
+ 
+ Example : what if you want a key or an exit box to appear only after a boss die.
+ 
+ ```javascript
+ map.RenderObjectsLayer(28)
+ ```
+ That specific image will be drawn
+ 
+ 
+
+
 
