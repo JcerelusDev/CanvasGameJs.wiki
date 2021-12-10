@@ -102,7 +102,7 @@ left, right,down,up
 .
 checkTiledCollision is not a special function, this is just an example.
 
-##### How to draw  tiled object Layers ?
+#### How to draw  tiled object Layers ?
 
 There are 2 ways to accomplish that
 
