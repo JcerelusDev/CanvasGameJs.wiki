@@ -33,7 +33,7 @@ gameFrame--
 
 
 ###### Good to know :
-<< gammeFrame is a bult in variable.>>
+<< gameFrame is a bult in variable.>>
 
 We are not limited to 1 layer,
 we can have many layers.
