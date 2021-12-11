@@ -4,8 +4,10 @@ a fake 3d depth in our 2d game, by adding different background
 layers and each with different speed
 depending on our needs.
 
+
 ##### How to use it ?
 It is simple to use :
+
 1) create layer like below :
 
 ```javascript
@@ -69,6 +71,18 @@ BgLayer.draw()
 }
 gameFrame--
 
+```
+By default it's horizontal (x axis), but depending on the game, you can set the vertical Boolean in the constructor to trues for the vertical (y axis).
+
+
+##### How to pass the vertical boolean
+
+```javascript
+var layer1 = new layerB(image,x,y,width,height,speed)
+
+var layer1 = new layerB(bg1,0,0,1200,500,0.8,true)
 
 
 ```
+
+
