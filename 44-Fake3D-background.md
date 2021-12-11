@@ -78,7 +78,7 @@ By default it's horizontal (x axis), but depending on the game, you can set the 
 ##### How to pass the vertical boolean
 
 ```javascript
-var layer1 = new layerB(image,x,y,width,height,speed)
+var layer1 = new layerB(image,x,y,width,height,speed,vertical)
 
 var layer1 = new layerB(bg1,0,0,1200,500,0.8,true)
 
