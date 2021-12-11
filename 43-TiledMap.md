@@ -107,7 +107,9 @@ checkTiledCollision is not a special function, this is just an example.
 There are 2 ways to accomplish that
 
 Example  :
+```javascript
 var map = new tiledMap("mymap.json","tileIm",16)
+```
  
  1.- Inside of (if loader condition) do the following :
 
