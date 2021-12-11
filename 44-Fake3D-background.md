@@ -72,7 +72,7 @@ BgLayer.draw()
 gameFrame--
 
 ```
-By default it's horizontal (x axis), but depending on the game, you can set the vertical Boolean in the constructor to trues for the vertical (y axis).
+By default it's horizontal (x axis), but depending on the game, you can set the vertical Boolean in the constructor to true for the vertical (y axis).
 
 
 ##### How to pass the vertical boolean
