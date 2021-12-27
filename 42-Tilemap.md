@@ -172,11 +172,11 @@ Let's build our tilemap
 ###### Example :
 
 ``` javascript
-const layer1 = new tileMap(level1,12,13,32,16,"yourtileset32.png")
+const layer1 = new tileMap(level1,12,13,18,32,16,"yourtileset32.png")
 
 // if you want a specific for another layer
 
-const layer2 = new tileMap(level2,12,13,32,16,"yourtileset32.png",25,78)
+const layer2 = new tileMap(level2,12,13,18,32,16,"yourtileset32.png",25,78)
 
 game.drawGame = function(){
 layer1.drawLevel()
