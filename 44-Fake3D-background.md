@@ -27,7 +27,7 @@ In the drawGame function do the following :
 ```javascript
 layer1.update()
 layer1.draw()
-gameFrame--
+
 ```
 
 
