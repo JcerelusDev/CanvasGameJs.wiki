@@ -31,18 +31,27 @@ var layer3 = new layerB(bg1,0,0,1200,100,1)
 To draw multiple layers we need
 to save them in an array like below
 
-In the drawGame function do the following :
-
 ```javascript
-var BgLayers = [layer1,layer2,layer3]
+var BgLayers [layer1,layer2,layer3]
 
-for(BgLayer of BgLayers){
-BgLayer.update()
-BgLayer.draw()
+function drawParaLlax(){
+for(BLayer of BgLayers){
+BLayer.update()
+BLayer.draw()
 }
 
+}
 
 ```
+
+In the drawGame function do the following :
+```javascript
+game.drawGame = function(){
+drawParaLlax()
+}
+```
+
+
 
 #### Good to know 
 << gameFrame is a bult in variable.>>
