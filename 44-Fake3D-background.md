@@ -8,35 +8,6 @@ depending on our needs.
 ##### How to use it ?
 It is simple to use :
 
-1) create layer like below :
-
-```javascript
-var layer1 = new layerB(image,x,y,width,height,speed)
-
-var bg1 = new Image
-bg1.src="yourImage.png"
-
-var layer1 = new layerB(bg1,0,0,1200,300,0.8)
-
-```
-
-2) Now it's time to update and draw the layer
-
-In the drawGame function do the following :
-
-```javascript
-layer1.update()
-layer1.draw()
-
-```
-
-
-
-###### Good to know :
-
-We are not limited to 1 layer,
-we can have many layers.
-
 You should have images with the same width else it won't work.
 
 ```javascript
@@ -62,8 +33,6 @@ In the drawGame function do the following :
 
 ```javascript
 var BgLayers = [layer1,layer2,layer3]
-
-
 
 for(BgLayer of BgLayers){
 BgLayer.update()
