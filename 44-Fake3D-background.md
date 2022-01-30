@@ -79,6 +79,18 @@ BgLayer.draw()
 for the parallax to work you need to use tha gameFrame variable in
 your left controller and right controller movement.
 
+````javascript
+function moveLeft(){
+player.x -=player.vx
+gameFrame--
+}
 
+function moveLeft(){
+player.x +=player.vx
+gameFrame--
+}
+
+
+```
 
 
