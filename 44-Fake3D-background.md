@@ -38,6 +38,7 @@ layer1.draw()
 We are not limited to 1 layer,
 we can have many layers.
 
+You should have images with the same width else it won't work.
 
 ```javascript
 var bg1 = new Image()
@@ -51,7 +52,7 @@ var layer1 = new layerB(bg1,0,0,1200,500,0.8)
 
 var layer2 = new layerB(bg1,0,0,1200,300,0.3)
 
-var layer3 = new layerB(bg1,0,400,1200,100,1)
+var layer3 = new layerB(bg1,0,0,1200,100,1)
 
 ```
 
