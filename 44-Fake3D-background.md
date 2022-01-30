@@ -1,4 +1,4 @@
-### What is the Fake3D background?
+### What is the Fake3D or para llax background?
 Fake3D background is a method that allows us to add
 a fake 3d depth in our 2d game, by adding different background
 layers and each with different speed
@@ -69,20 +69,14 @@ for(BgLayer of BgLayers){
 BgLayer.update()
 BgLayer.draw()
 }
-gameFrame--
-
-```
-By default it's horizontal (x axis), but depending on the game, you can set the vertical Boolean in the constructor to true for the vertical (y axis).
-
-
-##### How to pass the vertical boolean
-
-```javascript
-var layer1 = new layerB(image,x,y,width,height,speed,vertical)
-
-var layer1 = new layerB(bg1,0,0,1200,500,0.8,true)
 
 
 ```
+
+#### Good to know 
+for the parallax to work you need to use tha gameFrame variable in
+your left controller and right controller movement.
+
+
 
 
