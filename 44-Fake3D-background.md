@@ -33,7 +33,6 @@ layer1.draw()
 
 
 ###### Good to know :
-<< gameFrame is a bult in variable.>>
 
 We are not limited to 1 layer,
 we can have many layers.
@@ -75,6 +74,8 @@ BgLayer.draw()
 ```
 
 #### Good to know 
+<< gameFrame is a bult in variable.>>
+
 for the parallax to work you need to use tha gameFrame variable in
 your left controller and right controller movement.
 
