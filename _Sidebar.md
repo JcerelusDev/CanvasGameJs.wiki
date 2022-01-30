@@ -42,4 +42,4 @@
 ### isFollow
 ### Tilemap and grid system
 ### Tiled map Editor support
-### Fake3D Background
+### Fake3D Background or Parallax
