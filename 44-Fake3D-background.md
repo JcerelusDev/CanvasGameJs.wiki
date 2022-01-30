@@ -1,4 +1,4 @@
-### What is the Fake3D or para llax background?
+### What is the Fake3D or parallax background?
 Fake3D background is a method that allows us to add
 a fake 3d depth in our 2d game, by adding different background
 layers and each with different speed
