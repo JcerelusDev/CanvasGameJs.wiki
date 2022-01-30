@@ -9,6 +9,8 @@ depending on our needs.
 It is simple to use :
 
 You should have images with the same width else it won't work.
+Width of images is not the width you give in javascript, but the main width of the images.
+
 
 ```javascript
 var bg1 = new Image()
