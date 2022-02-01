@@ -14,7 +14,9 @@ And the second is to let a boss following the player if he is close to him.
 
 #### There are two special variables :
 
-###### goLeft and goRight 
+##### goLeft and goRight 
+They are two boolean variables
+
 You are going to check each of them,then write your logic inside of each of them.
 
 
