@@ -44,7 +44,7 @@ ene.x-= 1
 ene.row = //to the index that looks to the left 
 
 ene.col++ 
-if(ene.col > = to the number of columns){
+if(ene.col >= to the number of columns){
 ene.col = 0
 }
 
@@ -56,7 +56,7 @@ ene.x+= 1
 // in case of a spritesheet
 ene.row = //to the index that looks to the right. 
 ene.col++ 
-if(ene.col > = to the number of columns){
+if(ene.col >= to the number of columns){
 ene.col = 0
 }
 
