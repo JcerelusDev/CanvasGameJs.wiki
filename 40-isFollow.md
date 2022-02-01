@@ -35,6 +35,7 @@ in the update method.
 */
 
 game.update = function(){
+//code example 
 
  for(var ene of enemies){
 if(isFollow(player,ene)){
@@ -85,10 +86,11 @@ in the update method.
 */
  
 game.update = function(){
+//code example 
 
  if(isFollow(player,box)){
 if(goLeft){
-box.x-=3
+box.x-=1
 
 // in case of a spritesheet
 ene.row = //to the index that looks to the left 
@@ -101,7 +103,7 @@ ene.col = 0
 }
 
 if(goRight){
-box.x+=3
+box.x+=1
 
 // in case of a spritesheet
 ene.row = //to the index that looks to the right 
