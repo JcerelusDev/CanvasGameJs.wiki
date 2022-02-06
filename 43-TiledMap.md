@@ -138,13 +138,16 @@ that method is used to animate tile with type of objectgroup
 
 ##### How to use it
 First you need to use tiled editor animation editor
-Then in your javascript code do the following :
+Then in your javascript code do the following in the drawGame method :
 
 tileAnimation(gidValue,tile objectName)
 
 ```javascript
-
+game.drawGame = function(){
+if(loader){
 tileAnimation(61,"decor");
+}
+}
 ```
 
 
