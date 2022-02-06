@@ -133,6 +133,18 @@ depending on your drawing order.
  That specific image will be drawn
  
  
+### tileAnimation
+that method is used to animate tile with type of objectgroup
 
+##### How to use it
+First you need to use tiled editor animation editor
+Then in your javascript code do the following :
+
+tileAnimation(gidValue,tile objectName)
+
+```javascript
+
+tileAnimation(61,"decor");
+```
 
 
