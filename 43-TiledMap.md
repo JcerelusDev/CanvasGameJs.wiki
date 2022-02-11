@@ -120,7 +120,7 @@ You can decide to place the player behind object layers or in front of them
 depending on your drawing order.
 
 
- 2.- Inside of (if loader condition) you can draw them by their (gid) value
+ 2.- Inside of (if loader condition) you can draw them by their (gid value)
  that tiled editor give you in the json file .
  That give you full control, so you can decide when you want  to draw 
  a certain object , depending on your needs by using their gid value.
@@ -134,7 +134,7 @@ depending on your drawing order.
  
  
 ### tileAnimation
-that method is used to animate tile with type of objectgroup
+that method is used to animate (object layer tile) with type of objectgroup
 
 ##### How to use it
 First you need to use tiled editor animation editor
