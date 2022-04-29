@@ -12,7 +12,7 @@
 ### Rect()
 ### Stroke()
 ### Text()
-### drawGame()
+### drawGame() Or render()
 ### update()
 ### Sprite()
 ### drawSprite()
