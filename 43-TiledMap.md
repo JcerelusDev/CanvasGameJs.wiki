@@ -150,4 +150,7 @@ tileAnimation(61,"decor");
 }
 ```
 
+##### Important 
+While creating your animation object layer you need to use the custom properties create a boolean isAnimate and set it to true.
+Else you will have a bug in your game.
 
