@@ -1,6 +1,6 @@
 #### How to use stopAnimation method
 
-stopAnimation is easy to use, the when to use it, is up to you.
+stopAnimation is easy to use, when to use it, is up to you.
 That will depend on your logic.
 Imagine that we use the same game object
 ```javascript
