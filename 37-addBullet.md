@@ -90,10 +90,12 @@ var faceLeft = false
 
 function left(){
 faceLeft = true
+player.bullet = [];
 }
 
 function right(){
 faceLeft = false
+player.bullet = [];
 }
 
 
