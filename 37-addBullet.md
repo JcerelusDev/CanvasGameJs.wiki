@@ -66,15 +66,14 @@ b.y+= 5 or b.y -= 5
 #### To prevent the bullet from coming back do this everytime you switch direction
 
 ```javascript
-for(var i = 0; i < player.bullet.length; i++){
-player.bullet.splice(player.bullet.length,i)
+player.bullet = [];
 
 /*this will empty your bullet array and start over
 
 do it in your left command and right command.
 */
 
-}
+
 
 ```
 
