@@ -3,6 +3,12 @@
 tiledMap is a class that allows us to parse json tiled map
 and rendering the map on the stage.
 
+### Good to know 
+When you are creating your tileset in tiled you need to check the embedded checkbox.
+
+
+In your json file go to the tilesets[] and remove all of the slashes in image path
+
 ##### How to use tiledMap method ?
 
 1) the tiledMap class has three parameters :
@@ -149,6 +155,7 @@ tileAnimation(61,"decor");
 }
 }
 ```
+
 
 ##### Important 
 While creating your animation object layer you need to use the custom properties create a boolean isAnimate and set it to true.
