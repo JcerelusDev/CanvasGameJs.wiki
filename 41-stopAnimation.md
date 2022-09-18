@@ -15,4 +15,4 @@ game.stopAnimation();
 #### To reactivate animation 
 Use the setAnimation method, You will learn about that later.
 
-This is the way you can add pause and resume for your game.
+This is the way you can add pause and resume in your game.
