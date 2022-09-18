@@ -13,9 +13,6 @@ game.stopAnimation();
 ```
 
 #### To reactivate animation 
-Use that method :
-```javascript
-reqA = requestAnimationFrame(updateLoop)
-```
+Use the setAnimation method, You will learn about that later.
 
 This is the way you can add pause and resume for your game.
