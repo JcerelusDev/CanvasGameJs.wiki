@@ -39,6 +39,7 @@
 ### addBulletIm()
 ### kill()
 ### stopAnimation()
+### setAnimation()
 ### isFollow()
 ### Tilemap and grid system
 ### Tiled map Editor support
