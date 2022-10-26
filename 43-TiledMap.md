@@ -101,7 +101,7 @@ function bottomCollision(){
 
     for(var k in data.layers){
        if(data.layers[k].name =="collision"){
-          for(let ob of. 
+          for(let ob of
             data.layers[k].objects){
      
     if(tiledCollider(player,ob,true)){
