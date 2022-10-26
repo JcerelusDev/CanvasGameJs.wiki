@@ -91,6 +91,59 @@ if(tiledCollider(player,obj)){
 
 ```
 
+#### Important 
+If your game is a platformer there is a third parameter in tiledCollider method >>> the boolean isBottom 
+
+For bottom side collision do as follow : 
+```javascript
+function bottomCollision(){
+    if(isJumping)
+
+    for(var k in data.layers){
+       if(data.layers[k].name. 
+        =="collision"){
+          for(let ob of. 
+            data.layers[k].objects){
+     
+    if(tiledCollider(player,ob,true)){
+   player.y = ob.y +ob.height
+   player.vy = 0
+   
+
+}
+
+}
+
+}
+}
+
+
+}
+
+```
+
+In your jumping controller function set isJumping to true
+
+```javascript
+
+var JumpTime = 0
+
+var jumpForce = 18
+function jump(){
+   if(JumpTime < 2){
+      JumpTime++
+     player.vy -=  jumpForce 
+     isJumping = true
+
+
+     bottomCollision()
+
+}
+
+```
+
+
+
 ###### Good to know :
 data.layers is provided by the tiledMap class.
 
