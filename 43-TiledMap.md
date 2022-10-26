@@ -141,6 +141,8 @@ function jump(){
 
 ```
 
+#### JumpTime 
+JumpTime has to be set to zero everytime you are touching the top side of a tile ,so that you can jump again.
 
 
 ###### Good to know :
