@@ -13,7 +13,7 @@ Use that method only if needed.
 1.- the player or main character
 
 2.- world is the world to be explored by the player.
-It could a large background image or your map if it is a tile based game.
+It could be a large background image or your map if it is a tile based game.
 
 If the map is created by hand.
 ```javascript
@@ -32,7 +32,8 @@ height: map.length
 ```
 
 if it was created with tiled 
-in your json file you will get : the width and tilewidth
+in your json file you will get : the width and tilewidth values,
+
 the height and tileheight values
 
 ```javascript
@@ -45,7 +46,8 @@ the height and tileheight values
 
 ```
 
-3.- debug(optional only for debugging the camera) is a boolean if it is set to true it will draw the camera.
+3.- debug (optional only for debugging the camera)
+ is a boolean if it is set to true it will draw the camera.
 
 
 ### Example : 
@@ -55,7 +57,7 @@ Considering we are using the same player object and game object
 ```javascript
 var gameWorld ={x:0,y:0,width:100*32,height:12*32}
 game.drawGame = function(){
-game.setCam(player,gameWorld)
+game.setCam(player,gameWorld )
 
 // then draw everything after setCam
 }
