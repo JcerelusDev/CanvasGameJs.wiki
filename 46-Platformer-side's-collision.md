@@ -1,4 +1,18 @@
-### only 2d array platformer sides collision
+### works for 2d array platformer sides collision
+
+If your array is 1d
+We have a method to convert your 1d array to 2d array
+```javascript
+var my1dArr = [
+   0,0,0,0,0,
+   1,0,0,1,1,
+   0,0,0,0,0
+]
+
+var my2dArr = my1dArr.parse2D()
+
+```
+
 
 There are methods for all 4 sides :
 
