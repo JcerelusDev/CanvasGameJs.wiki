@@ -5,10 +5,10 @@ hold it in a variable
 
 ### Example :
 ```javascript
-Sprite(x,y,w,h,vx,vy,color,id)
+Sprite(x,y,w,h,vx,vy,color,rotation,id)
 
 
-var player = new Sprite(30,40,32,32,5,5,"red","player")
+var player = new Sprite(30,40,32,32,5,5,"red",0,"player")
 ```
 
 ### code explaination
@@ -29,4 +29,63 @@ vy = 5 // vy stands for velocity y. It could be any number it depends on you
 
 color = "red"
 
+rotation = 0 
+
 id = "player" // id is optional
+
+
+### Important 
+rotation has been added in order to perform mele attack , the sword can be create using ctx.fillRect method or you can use image .
+
+If you use an image you have to use the >>  drawSpriteImg() method.
+
+That method is useful if your spritesheet doesn't have sword attack frames.
+
+In an RPG game you can grab different things to fight : 
+Axe, sword or a stick, the rotation will be your savior
+
+```javascript
+const player = new Sprite(4,100,32,32,8,8,"red",0)     
+
+var sword = new Sprite(player.x,player.y+10,40,8,0,0,"transparent",0)    
+
+var isAttack = false
+
+      // update
+    game.update = 
+     function(secondPassed){
+
+         //controller
+          movement()
+
+         sword.x = 
+   player.x+player.w
+         sword.y = player.y + 10
+
+          if(isAttack){
+            sword.color="blue"
+          attack()
+          }else{
+           
+        sword.color="transparent"
+            sword.rotation = 0
+          }
+ 
+}
+
+    // render
+     game.render = function(){
+        player.drawSprite()
+        sword.drawSprite()
+        
+ }
+
+
+ //perform attack
+  function attack(){
+   sword.rotation -= 10
+}
+
+
+```
+That was an example with ctx.fillRect
