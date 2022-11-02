@@ -36,7 +36,10 @@ id = "player" // id is optional
 
 
 ### Important 
-rotation has been added in order to perform mele attack , the sword can be create using ctx.fillRect method or you can use image .
+rotation has been added in order to perform mele attack , the sword can be create using ctx.fillRect using
+drawSprite() method
+
+or you can use image 
 
 If you use an image you have to use the >>  drawSpriteImg() method.
 
