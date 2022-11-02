@@ -382,9 +382,7 @@ sword.w = 40 // used to hide the sword
   
  
  
- function vec2(x,y){
-  return {x,y}
- }
+ 
  
 
  
