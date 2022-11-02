@@ -49,9 +49,9 @@ In an RPG game you can grab different things to fight :
 Axe, sword or a stick, the rotation will be your savior
 
 ```javascript
-const player = new Sprite(4,100,32,32,8,8,"red",0)     
+const player = new Sprite(4,100,32,32,8,8,"red")     
 
-var sword = new Sprite(player.x,player.y+10,40,8,0,0,"transparent",0)    
+var sword = new Sprite(player.x,player.y+10,40,8,0,0,"transparent"0)    
 
 var isAttack = false
 
