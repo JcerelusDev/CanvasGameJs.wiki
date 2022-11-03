@@ -51,7 +51,7 @@ Axe, sword or a stick, the rotation will be your savior
 ```javascript
 const player = new Sprite(4,100,32,32,8,8,"red")     
 
-var sword = new Sprite(player.x,player.y+10,40,8,0,0,"transparent",0)    
+var sword = new Sprite(player.x+player.w,player.y+player.h/2,0,2,0,0,"transparent",0)         
 
 var isAttack = false
 
@@ -196,8 +196,7 @@ const game = new Stage()
 
 const player = new Sprite(4,100,32,32,8,8,"red",0)     
 
-var sword = new Sprite(player.x,player.y+10,0,8,0,0,"transparent",0)     
-
+var sword = new Sprite(player.x+player.w,player.y+player.h/2,0,2,0,0,"transparent",0)     
 const enemy = new Sprite(170,100,32,32,8,8,"gold",0)     
 
 
@@ -222,7 +221,7 @@ const enemy = new Sprite(170,100,32,32,8,8,"gold",0)
           movement()
 
          sword.x = player.x+player.w
-         sword.y = player.y + 10
+sword.y = player.y + player.h/1.5
 
           if(isAttack){
             sword.color="blue"
