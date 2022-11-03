@@ -64,7 +64,7 @@ var isAttack = false
 
          sword.x = 
    player.x+player.w
-         sword.y = player.y + 10
+         sword.y = player.y + player.h/1.5
 
           if(isAttack){
             sword.color="blue"
@@ -100,7 +100,7 @@ When flipX is set true there's another collision detection method :  isFlipColli
 
 ##### example :
 ```javascript
-   if(isFlipCollide(sword,enemy) || isCollide(sword,enemy)){
+   if(isFlipCollide(sword,enemy)){
      enemy.w-=0.5
      enemy.h-=0.5
      if(enemy.w < 12 || enemy.h < 12){
@@ -108,9 +108,6 @@ When flipX is set true there's another collision detection method :  isFlipColli
      }
    }
 ``` 
-
-The isFlipCollide is used for the flipping side
-and isCollide for non flipping side
 
 
 
@@ -203,7 +200,7 @@ const enemy = new Sprite(170,100,32,32,8,8,"gold",0)
 
 
   function destroyEnemy(){
-   if(isFlipCollide(sword,enemy) || isCollide(sword,enemy)){
+   if(isFlipCollide(sword,enemy)){
      enemy.w-=0.5
      enemy.h-=0.5
      if(enemy.w < 12 || enemy.h < 12){
