@@ -5,7 +5,7 @@ The (add) Method can add any html element that was created using the document.cr
 
 example : button,div,p,span and so on.
 
-There are 2 ways to use the add nethod 
+There are 2 ways to use the add method 
 
 ### Example :
 1)
