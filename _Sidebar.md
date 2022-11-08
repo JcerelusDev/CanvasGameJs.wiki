@@ -45,3 +45,4 @@
 ### Tiled map Editor support
 ### Fake3D Background or Parallax
 ### 2d Array platformer sides collision
+### createParticle (particles effect)
