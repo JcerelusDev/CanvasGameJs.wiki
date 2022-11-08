@@ -44,6 +44,14 @@ game.update = function(){
 game.drawGame = function(){
 //learn that method later on
 }
+
+// game.drawGame == game.render 
+
+game.render = function(){
+//learn that method later on
+}
+
+
 ```
 
 
@@ -68,6 +76,10 @@ game.drawGame = function(){
 //learn those method later on
 }
 
+game.render = function(){
+//learn those method later on
+}
+
 ```
 
-
+You can use either render or drawGame they are the same .
