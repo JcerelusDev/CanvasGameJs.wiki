@@ -79,7 +79,8 @@ For platformer style game look for
 
 <pre><code>
 &lt;a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision"&gt;&lt;/a&gt
-</pre></code>
+</code>
+</pre>
 
 
 
