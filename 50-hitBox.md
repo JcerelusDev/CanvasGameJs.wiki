@@ -24,7 +24,7 @@ function attack(){
 
 ```
 
-The gap is something related to the sword length from the player body to the object or enemy in question. 
+The gap is something related to the sword length from object1 body to  object 2 body. 
 
 ##### Important
 It could be the enemy to the player also it's depend on who performs the action.
