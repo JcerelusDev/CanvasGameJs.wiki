@@ -25,3 +25,17 @@ function attack(){
 ```
 
 The gap is something related to the sword length from the player body to the object or enemy in question. 
+
+##### Important
+It could be the enemy to the player also it's depend on who performs the action.
+
+##### Example : 
+```javascript
+function attack(){
+  if(hitBox(enemy,player,70)){
+    player.life -= 2
+}
+}
+
+```
+
