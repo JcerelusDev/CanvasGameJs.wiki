@@ -1,4 +1,4 @@
-## How to use audio.pause method
+## How to use stopSound method
 
 First of all what is that method
 
@@ -11,7 +11,7 @@ the game with one line of code
 
 Considering we want to stop the sound above
 ```javascript
-yourSoundVariable.audio.pause()
+stopSound(yoursoundVariable)
 ```
 
 only one simple method
