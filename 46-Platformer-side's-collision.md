@@ -102,13 +102,13 @@ TopTiledCollider(lname,obj)
 
 ```javascript
 
-TopTiledCollider("collision",player)
+TopTileCollider("collision",player)
 
-BottomTiledCollider("collision",player)
+BottomTileCollider("collision",player)
 
-LeftTiledCollider("collision",player)
+LeftTileCollider("collision",player)
 
-RightTiledCollider("collision",player)
+RightTileCollider("collision",player)
 
 
 
