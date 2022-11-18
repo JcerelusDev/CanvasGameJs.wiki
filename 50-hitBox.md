@@ -7,6 +7,7 @@ Depending on the game you are building you may need to attack the enemies or usi
 
 ### Info 
 The method has 3 parameters :
+
 1.- player 
 
 2.- the object or enemy you perform the attack on 
