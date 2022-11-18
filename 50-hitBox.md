@@ -12,7 +12,7 @@ The method has 3 parameters :
 
 2.-  object 2 who receives the attack 
 
-3.- gap (type number) , the distance existing between your player sword , foot or hand and the object or enemy.
+3.- gap (type number) , the distance existing between your object 1 sword , foot or hand and the position of object 2.
 
 ##### Example : 
 ```javascript
