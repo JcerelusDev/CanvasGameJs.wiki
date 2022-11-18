@@ -76,6 +76,9 @@ collision between the player and
 a tiled object layer.
 
 For platformer style game look for 
+```html
+<a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision"></a>
+```
 
 
 ###### Example with code
