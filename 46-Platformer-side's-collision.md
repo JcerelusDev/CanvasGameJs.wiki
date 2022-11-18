@@ -91,6 +91,7 @@ There are 4 collision detection
 
 #### How to use them ?
 It has 2 parameters 
+
 1 :  layername
 
 2 : object to be collided
@@ -118,7 +119,8 @@ LeftTiledCollider should be in your right controller
 
 RightTiledCollider should be in your left controller
 
-BottomTiledCollider should be in your jump controller and the boolean isJumping should be set to true in your controller beffor you call
+BottomTiledCollider should be in your jump controller
+and the boolean isJumping should be set to true in your controller before you call
 
 ##### BottomTiledCollider
 
