@@ -115,21 +115,21 @@ RightTiledCollider("collision",player)
 ```
 
 ##### Important 
-LeftTiledCollider should be in your right controller 
+LeftTileCollider should be in your right controller 
 
-RightTiledCollider should be in your left controller
+RightTileCollider should be in your left controller
 
-BottomTiledCollider should be in your jump controller
+BottomTileCollider should be in your jump controller
 and the boolean isJumping should be set to true in your controller before you call
 
-##### BottomTiledCollider
+##### BottomTileCollider
 
 ```javascript
 function jump(){
 isJumping = true
 player.vy = - 20
 
-BottomTiledCollider("collision",player)
+BottomTileCollider("collision",player)
 
 }
 
