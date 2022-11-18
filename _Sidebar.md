@@ -48,3 +48,4 @@
 ### createParticle (particles effect)
 ### RainEffect
 ### SnowEffect
+### hitBox
