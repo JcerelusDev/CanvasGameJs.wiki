@@ -2,8 +2,7 @@
 The hitBox method is responsible for attack collision detection.
 
 Depending on the game you are building you may need to attack the enemies or using your attack animation frames to break a wall or a 🚪. This is not an easy task, so this is where 
-#### hitBox method
-is needed.
+###### hitBox method is needed.
 
 
 ### Info 
