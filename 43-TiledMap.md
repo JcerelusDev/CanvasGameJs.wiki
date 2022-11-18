@@ -75,6 +75,8 @@ tiledCollider()  method to detect
 collision between the player and
 a tiled object layer.
 
+For platformer style game look for 
+
 
 ###### Example with code
 ```javascript
@@ -91,35 +93,9 @@ if(tiledCollider(player,obj)){
 
 ```
 
-#### Important 
-If your game is a platformer there is a third parameter in tiledCollider method >>> the boolean isBottom 
+
 
 For bottom side collision do as follow : 
-```javascript
-function bottomCollision(){
-    if(isJumping)
-
-    for(var k in data.layers){
-       if(data.layers[k].name =="collision"){
-          for(let ob of
-            data.layers[k].objects){
-     
-    if(tiledCollider(player,ob,true)){
-   player.y = ob.y +ob.height
-   player.vy = 0
-   
-
-}
-
-}
-
-}
-}
-
-
-}
-
-```
 
 In your jumping controller function set isJumping to true
 
@@ -135,7 +111,7 @@ function jump(){
      isJumping = true
 
 
-     bottomCollision()
+     BottomTiledCollider("collision",player)
 
 }
 
