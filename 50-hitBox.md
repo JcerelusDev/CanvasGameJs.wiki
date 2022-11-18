@@ -8,9 +8,9 @@ Depending on the game you are building you may need to attack the enemies or usi
 ### Info 
 The method has 3 parameters :
 
-1.- player 
+1.-  object 1 who performs the atttack
 
-2.- the object or enemy you perform the attack on 
+2.-  object 2 who receives the attack 
 
 3.- gap (type number) , the distance existing between your player sword , foot or hand and the object or enemy.
 
