@@ -77,10 +77,8 @@ a tiled object layer.
 
 For platformer style game look for 
 
-<pre><code>
-&lt;a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision"&gt;&lt;/a&gt
-</code>
-</pre>
+<a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision">Platformer side's collision</a>
+
 
 
 
