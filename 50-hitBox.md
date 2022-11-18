@@ -1,0 +1,24 @@
+### What is hitBox ?
+The hitBox method is responsible for attack collision detection.
+
+Depending on the game you are building you may need to attack the enemies or using your attack animation frames to break a wall or a 🚪. This is not an easy task, so this is where #### hitBox method
+is needed.
+
+
+### Info 
+The method has 3 parameters :
+1.- player 
+
+2.- the object or enemy you perform the attack on 
+
+3.- gap (type number) , the distance existing between your player sword , foot or hand and the object or enemy.
+
+##### Example : 
+```javascript
+function attack(){
+  if(hitBox(player,enemy,102)){
+   enemy.life -= 2
+}
+}
+
+```
