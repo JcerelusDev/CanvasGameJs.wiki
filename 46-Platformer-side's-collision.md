@@ -68,10 +68,71 @@ bottomCollider should be used in the jump function, then we need to set the a bu
   player.vy -= 20
     isJumping = true
      
-Bottom Collider(collision,player,32,3)
+BottomCollider(collision,player,32,3)
 
 }
 ```
 
 LeftCollider in your left movement && RightCollider in your right movement
+
+
+### Special 4 sides collisions for platformer build with tiled editor.
+
+There are 4 collision detection
+
+1 .- TopTileCollider for top side
+
+2 .- LeftTileCollider for left side
+
+3 .- BottomTileCollider for bottom side
+
+4 .- RightTileCollider for right side.
+
+
+#### How to use them ?
+It has 2 parameters 
+1 :  layername
+
+2 : object to be collided
+
+TopTiledCollider(lname,obj)
+
+
+
+```javascript
+
+TopTiledCollider("collision",player)
+
+BottomTiledCollider("collision",player)
+
+LeftTiledCollider("collision",player)
+
+RightTiledCollider("collision",player)
+
+
+
+```
+
+##### Important 
+LeftTiledCollider should be in your right controller 
+
+RightTiledCollider should be in your left controller
+
+BottomTiledCollider should be in your jump controller and the boolean isJumping should be set to true in your controller beffor you call
+
+##### BottomTiledCollider
+
+```javascript
+function jump(){
+isJumping = true
+player.vy = - 20
+
+BottomTiledCollider("collision",player)
+
+}
+
+```
+
+
+
 
