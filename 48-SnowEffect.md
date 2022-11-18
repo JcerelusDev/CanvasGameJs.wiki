@@ -8,5 +8,7 @@ That method has one parameter
 
 ###Example :
 ```javascript
- new SnowEffect(game.stage)
+ var world ={x:0,y:0,width:1200,heigt:500}
+ new RainEffect(world)
+```
 ```
