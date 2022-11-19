@@ -21,14 +21,16 @@ The target is the entity to which you want to attach the particles effect.
 createParticle has 2 parameter
 target >> the object to which you attach the particles
 
-name >> there are four possible names :
+name >> there are five possible names :
 1.- fire for fire effects
 
 2.- smoke for smoke effects
 
-3.- waterfall for water efects
+3.- waterfall for water effects
 
-4.-  self is used for the object's image ,it will simulate image destruction.
+4 .- rainbow for multicolor effects
+
+5.-  self is used for the object's image ,it will simulate image destruction.
 
 ```javascript
 new createParticle(target,name)
