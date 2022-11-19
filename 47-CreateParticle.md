@@ -50,4 +50,4 @@ new createParticle(enemy,30,"waterfall")
 new createParticle(block,8,"smoke")
 ```
 
-###Important don't abuse particle effects,because they may slow your game down. Use those method wisely.
+##### Important don't abuse particle effects,because they may slow your game down. Use those method wisely.
