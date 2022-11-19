@@ -18,10 +18,15 @@ The target is the entity to which you want to attach the particles effect.
 
 #### Fire Particles :
 
-createParticle has 2 parameter
+createParticle has three (3) parameters
+
 target >> the object to which you attach the particles
 
-name >> there are five possible names :
+size >> the amount of particles
+
+name >> there are five possible
+ 
+names :
 1.- fire for fire effects
 
 2.- smoke for smoke effects
@@ -33,16 +38,16 @@ name >> there are five possible names :
 5.-  self is used for the object's image ,it will simulate image destruction.
 
 ```javascript
-new createParticle(target,name)
+new createParticle(target,20,name)
 ```
 
 #### Example :
 ```javascript
 const enemy = new Sprite(0,0,32,32,10,10,"blue")
 
-new createParticle(enemy,"fire")
-new createParticle(enemy,"waterfall")
-new createParticle(block,"smoke")
+new createParticle(enemy,10,"fire")
+new createParticle(enemy,30,"waterfall")
+new createParticle(block,8,"smoke")
 ```
 
 ###Important don't abuse particle effects,because they may slow your game down. Use those method wisely.
