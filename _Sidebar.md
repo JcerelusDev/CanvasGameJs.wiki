@@ -49,3 +49,4 @@
 ### RainEffect
 ### SnowEffect
 ### hitBox
+### canDraw
