@@ -2,7 +2,7 @@
 Tile based game is powerful for 2d games, but it can also be a headache when you are drawing a large map ,your game will become slower and sometimes non playable. This is why it's important to draw a certain amount of the map when needed.
 
 #### How to do that ?
-1.- First of all you don't have to use that method for your map if you used tiled editor you are using (tiledMap)  or you draw by hand using   the tileMap the library already taken care of that for you.
+1.- First of all you don't have to use that method for your map if you used tiled editor you are using (tiledMap)  https://github.com/JcerelusDev/canvas00/wiki/43-TiledMap  or you are drawing by hand using   the (tileMap)  https://github.com/JcerelusDev/canvas00/wiki/43-TiledMap the library has already taken care of that for you.
 
 
 2.- If you used tiled edtor to spawn enemies or other objects to the stage, this is where you have to use it , it will prevent unnecessary drawing which can slow your game.
