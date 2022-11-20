@@ -80,13 +80,13 @@ LeftCollider in your left movement && RightCollider in your right movement
 
 There are 4 collision detection
 
-1 .- TopTileCollider for top side
+1 .- TopTiledCollider for top side
 
-2 .- LeftTileCollider for left side
+2 .- LeftTiledCollider for left side
 
-3 .- BottomTileCollider for bottom side
+3 .- BottomTiledCollider for bottom side
 
-4 .- RightTileCollider for right side.
+4 .- RightTiledCollider for right side.
 
 
 #### How to use them ?
@@ -102,34 +102,34 @@ TopTiledCollider(lname,obj)
 
 ```javascript
 
-TopTileCollider("collision",player)
+TopTiledCollider("collision",player)
 
-BottomTileCollider("collision",player)
+BottomTiledCollider("collision",player)
 
-LeftTileCollider("collision",player)
+LeftTiledCollider("collision",player)
 
-RightTileCollider("collision",player)
+RightTiledCollider("collision",player)
 
 
 
 ```
 
 ##### Important 
-LeftTileCollider should be in your right controller 
+LeftTiledCollider should be in your right controller 
 
-RightTileCollider should be in your left controller
+RightTiledCollider should be in your left controller
 
-BottomTileCollider should be in your jump controller
+BottomTiledCollider should be in your jump controller
 and the boolean isJumping should be set to true in your controller before you call
 
-##### BottomTileCollider
+##### BottomTiledCollider
 
 ```javascript
 function jump(){
 isJumping = true
 player.vy = - 20
 
-BottomTileCollider("collision",player)
+BottomTiledCollider("collision",player)
 
 }
 
