@@ -42,5 +42,5 @@ player.flipY = false
 The code above is an example
 you should use it depending on your sprite.
 
-To avoid performance issues you'd better find the correct sprite for your game, instead of using the flip property.
+
 
