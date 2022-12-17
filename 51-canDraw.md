@@ -5,9 +5,9 @@ Tile based game is powerful for 2d games, but it can also be a headache when you
 1.- First of all you don't have to use that method for your map if you used tiled editor you are using (tiledMap)  https://github.com/JcerelusDev/canvas00/wiki/43-TiledMap  or you are drawing by hand using   the (tileMap)  https://github.com/JcerelusDev/canvas00/wiki/43-TiledMap the library has already taken care of that for you.
 
 
-2.- If you used tiled edtor to spawn enemies or other objects to the stage, this is where you have to use it , it will prevent unnecessary drawing which can slow your game.
+2.- If you used tiled editor to spawn enemies or other objects to the stage, this is where you have to use it , it will prevent unnecessary drawing which can slow your game.
 
-It has to parameters :
+It has two parameters :
 
 1.- the object (entity)
 
