@@ -12,7 +12,7 @@ Considering we use the same game object from the beginning
 Use game.fps = the number of your choice.
 
 ```javascript
-game.fps = 15
+game.fps = 30
 
 // this is game loop
 
