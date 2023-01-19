@@ -56,6 +56,8 @@ game.render = function(){
 
 And also use the setAnimation method 
 
+https://github.com/JcerelusDev/canvas00/wiki/42-setAnimation
+
 Put them in the bottom of your js file not close to the game object.
 If you dont declare them ,they will be undefined and break your game.
 
