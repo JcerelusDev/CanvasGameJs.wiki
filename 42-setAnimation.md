@@ -1,13 +1,24 @@
 ### What is setAnimation ? 
+Is responsible for your game loop
+Without it the game can't run 
 
-That method is used to resume game after being paused by using the previous method stopAnimation.
+It requires one argument
+which is the amount of fps.
+
+That gives you full control over the game loop , it is useful according to the type of game you are developing.
+
+```javascript
+ game.setAnimation(fps)
+```
+
+That method is also  used to resume game after being paused by using the previous method stopAnimation.
 
 ###### Code Example :
 Do the following inside of your resume game function after being paused.
 
 ```javascript
 function resume(){
-game.setAnimation()
+game.setAnimation(15)
 }
 ```
 
