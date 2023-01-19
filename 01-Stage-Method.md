@@ -58,10 +58,9 @@ And also use the setAnimation method
 
 https://github.com/JcerelusDev/canvas00/wiki/42-setAnimation
 
-Put them in the bottom of your js file not close to the game object.
-If you dont declare them ,they will be undefined and break your game.
 
- Like that
+
+ As follow :
 ```javascript
 const game = new Stage()
 /* other lines of code 
@@ -82,6 +81,8 @@ game.drawGame = function(){
 game.render = function(){
 //learn those method later on
 }
+
+game.setAnimation(fps)
 
 ```
 
