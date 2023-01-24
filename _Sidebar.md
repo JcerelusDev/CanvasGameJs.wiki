@@ -30,7 +30,7 @@
 ### isCollide()
 ### isInterCirc()
 ### playSound()
-### audio.pause()
+### stopSound()
 ### get()
 ### getAll()
 ### flipping properties
