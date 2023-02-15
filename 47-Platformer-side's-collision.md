@@ -117,10 +117,7 @@ RightTiledCollider("collision",player)
 
 ```
 
-##### Important 
-LeftTiledCollider should be in your right controller 
 
-RightTiledCollider should be in your left controller
 
 ##### Good to know
 For BottomTiledCollider to work we need to set the  built-in boolean which is isJumping to true.
@@ -137,6 +134,70 @@ player.vy = - jumpForce
 
 ```
 
+##### Very Important to know for that method to work do as follow :
+
+``` javascript
+const player = new SpriteSheet(6,6,51,71,100,1,32,32,0,0)
+
+```
+
+Then in your left direction
+player.vx = - 10
+
+Then
+
+player.x+= player.vx
+
+
+Then in your right direction
+player.vx =  10
+
+Then
+
+player.x+= player.vx
+
+That allows the system to know if you move to the left or to the right
+
+
+##### Example for platformer game :
+
+
+
+```javascript
+ const game = new Stage
+------
+-----
+------
+
+game.update = function(){
+player.setBody()
+
+player.oldX = player.x
+player.oldY = player.y
+
+movement() //  game controllers function to move the character 
+
+game.setCollider(player,false,true)
+ /* i set isVisible to false for production, but in development you can set it to true
+
+And the last one isTiled  is because i used tiled editor
+*/
+
+TopTiledCollider("collision",player)
+BottomTiledCollider("collision",player)
+LeftTiledCollider("collision",player)
+RightTiledCollider("collision",player)
+
+
+}
+
+game.render = function(){
+
+
+}
+
+
+```
 
 
 
