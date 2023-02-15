@@ -34,7 +34,7 @@ Then
 player.x+= player.vx
 
 
-Then in your left direction
+Then in your right direction
 player.vx =  10
 
 Then
