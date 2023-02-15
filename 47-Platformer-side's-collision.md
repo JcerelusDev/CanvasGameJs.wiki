@@ -76,7 +76,71 @@ For BottomCollider to work we need to set the  built-in boolean which is isJumpi
 }
 ```
 
-LeftCollider in your left movement && RightCollider in your right movement
+##### Very Important to know for that method to work do as follow :
+
+``` javascript
+const player = new SpriteSheet(6,6,51,71,100,1,32,32,0,0)
+
+```
+
+Then in your left direction
+player.vx = - 10
+
+Then
+
+player.x+= player.vx
+
+
+Then in your right direction
+player.vx =  10
+
+Then
+
+player.x+= player.vx
+
+That allows the system to know if you move to the left or to the right
+
+
+##### Example for platformer game :
+
+
+
+```javascript
+ const game = new Stage
+------
+-----
+------
+
+game.update = function(){
+player.setBody()
+
+player.oldX = player.x
+player.oldY = player.y
+
+movement() //  game controllers function to move the character 
+
+game.setCollider(player,false,false)
+ /* i set isVisible to false for production, but in development you can set it to true
+
+And the last one isTiled  is set to false because i didn't use tiled editor
+*/
+
+TopCollider("collision",player)
+BottomCollider("collision",player)
+LeftCollider("collision",player)
+RightCollider("collision",player)
+
+
+}
+
+game.render = function(){
+
+
+}
+
+
+```
+
 
 
 ### Special 4 sides collisions for platformer build with tiled editor.
