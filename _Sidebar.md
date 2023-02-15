@@ -43,6 +43,7 @@
 ### isFollow()
 ### Tilemap and grid system
 ### Tiled map Editor support
+### setCollider
 ### Fake3D Background or Parallax
 ### 2d Array platformer sides collision
 ### createParticle (particles effect)
