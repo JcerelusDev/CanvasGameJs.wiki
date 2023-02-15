@@ -51,3 +51,4 @@
 ### SnowEffect
 ### hitBox
 ### canDraw
+### scale
