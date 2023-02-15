@@ -2,6 +2,8 @@
 
 Scale is used to increase the size of your game, the best thing about it is you only have to apply it to the global game object and everything will be scaled.
 
+Imagine you have tile based game where the tiles are 16*16 that is considerable small for visual attraction .
+
 #### Scale limit 
 
 It starts from 1 which is the default to 2
