@@ -65,7 +65,7 @@ movement() //  game controllers function to move the character
 game.setCollider(player,false,true)
  /* i set isVisible to false for production, but in development you can set it to true
 
-And the last one isTiled  is because i used tiled editor
+And the last one isTiled  is to true because i used tiled editor
 */
 
 TopTiledCollider("collision",player)
