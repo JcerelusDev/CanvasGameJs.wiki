@@ -6,16 +6,16 @@ For example in platformer game even if the character is not on the edge of a pla
 The setCollider method will fux that issue.
 
 ### how to use it :
-setCollider has 3 arguments
+setCollider has 2 arguments
 
 1 the sprite
 
 2 a boolean isVisible for debug so that you may see the part of the character that can collide
 
-3 a boolean isTiled if you using tiled editor and object layer for collision blocks
+
 
 setCollider will add .collider object as a child to its parent 
-If it is setCollider(player,true,true)
+If it is setCollider(player,true)
 
 We Will have player.collider
 
@@ -62,7 +62,7 @@ player.oldY = player.y
 
 movement() //  game controllers function to move the character 
 
-game.setCollider(player,false,true)
+game.setCollider(player,false)
  /* i set isVisible to false for production, but in development you can set it to true
 
 And the last one isTiled  is to true because i used tiled editor
