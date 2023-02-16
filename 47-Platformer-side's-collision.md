@@ -119,10 +119,9 @@ player.oldY = player.y
 
 movement() //  game controllers function to move the character 
 
-game.setCollider(player,false,false)
- /* i set isVisible to false for production, but in development you can set it to true
+game.setCollider(player,false)
 
-And the last one isTiled  is set to false because i didn't use tiled editor
+ /* i set isVisible to false for production, but in development you can set it to true
 */
 
 TopCollider("collision",player)
@@ -241,10 +240,9 @@ player.oldY = player.y
 
 movement() //  game controllers function to move the character 
 
-game.setCollider(player,false,true)
+game.setCollider(player,false)
  /* i set isVisible to false for production, but in development you can set it to true
 
-And the last one isImportantto true because i used tiled editor
 */
 
 TopTiledCollider("collision",player)
