@@ -156,7 +156,7 @@ There are 2 ways to accomplish that.
 ##### Good to know :
 If you want to render object without passing their gid value.
 
- In tiled editor when you place object image you can see on the left its properties, the type is empty modify it with a type of auto.
+ In tiled editor when you place object image you can see on the left its properties, the type is empty modify it with a type of "auto".
 
 To render the object(s) , you need to call RenderObjectLayer even once.
 
