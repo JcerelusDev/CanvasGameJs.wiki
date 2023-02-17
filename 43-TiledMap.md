@@ -73,9 +73,12 @@ You have to use :
 
 tiledCollider()  method to detect
 collision between the player and
-a tiled object layer.
+a tiled object layer .
 
-For platformer style game look for 
+#### Remember this is for top down based game
+
+
+ #### For platformer style game look for 
 
 <a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision">Platformer side's collision</a>
 
@@ -115,7 +118,7 @@ function jump(){
      isJumping = true
 
 
-     BottomTiledCollider("collision",player)
+     
 
 }
 
@@ -144,7 +147,20 @@ checkTiledCollision is not a special function, this is just an example.
 
 #### How to draw  tiled object Layers ?
 
-There are 2 ways to accomplish that
+There are 2 ways to accomplish that.
+
+1 .- RenderObjectLayer(gid) // see that in your json file
+
+2 .- RenderObjectLayer() without passing gid
+
+##### Good to know :
+If you want to render object without passing their gid value.
+
+ In tiled editor when you place object image you can see on the left its properties, the type is empty modify it with a type of auto.
+
+To render the object(s) , you need to call RenderObjectLayer even once.
+
+
 
 Example  :
 ```javascript
@@ -154,8 +170,14 @@ var map = new tiledMap("mymap.json","tileIm",16)
  1.- Inside of (if loader condition) do the following :
 
 ```javascript
-map.RenderObjectsLayer()
+map.RenderObjectsLayer(gid)
+// to draw a specific object
+
+//all objects with type of auto will be rendered.
+
 ```
+
+
 You can decide to place the player behind object layers or in front of them
 depending on your drawing order.
 
@@ -173,25 +195,22 @@ depending on your drawing order.
  That specific image will be drawn
  
  
-### tileAnimation
+### objectAnimation
 that method is used to animate (object layer tile) with type of objectgroup
 
 ##### How to use it
 First you need to use tiled editor animation editor
-Then in your javascript code do the following in the drawGame method :
+Then in your javascript code do the following in the drawGame method
 
-tileAnimation(gidValue,tile objectName)
+objectAnimation(gidValue,tile objectName)
 
 ```javascript
 game.drawGame = function(){
 if(loader){
-tileAnimation(61,"decor");
+game.objectAnimation(61,"decor");
 }
 }
 ```
 
 
-##### Important 
-While creating your animation object layer you need to use the custom properties create a boolean isAnimate and set it to true.
-Else you will have a bug in your game.
 
