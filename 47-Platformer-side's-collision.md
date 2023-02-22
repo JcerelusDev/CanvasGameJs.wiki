@@ -185,6 +185,7 @@ BottomTiledCollider("collision",player)
 
 
 //for horizontal check
+game.setCollider(player,false)
 LeftTiledCollider("collision",player)
 
 RightTiledCollider("collision",player)
