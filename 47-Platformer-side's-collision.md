@@ -124,8 +124,16 @@ game.setCollider(player,false)
  /* i set isVisible to false for production, but in development you can set it to true
 */
 
+
+//for vertical check
+game.setCollider(player,false)
+
 TopCollider("collision",player)
 BottomCollider("collision",player)
+
+//for horizontal check
+game.setCollider(player,false)
+
 LeftCollider("collision",player)
 RightCollider("collision",player)
 
@@ -167,11 +175,16 @@ TopTiledCollider(lname,obj)
 
 
 ```javascript
+//for vertical check
+
+game.setCollider(player,false)
 
 TopTiledCollider("collision",player)
 
 BottomTiledCollider("collision",player)
 
+
+//for horizontal check
 LeftTiledCollider("collision",player)
 
 RightTiledCollider("collision",player)
@@ -245,8 +258,11 @@ game.setCollider(player,false)
 
 */
 
+game.setCollider(player,false)
 TopTiledCollider("collision",player)
 BottomTiledCollider("collision",player)
+
+game.setCollider(player,false)
 LeftTiledCollider("collision",player)
 RightTiledCollider("collision",player)
 
