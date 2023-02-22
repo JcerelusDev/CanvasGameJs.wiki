@@ -33,7 +33,7 @@
 ### stopSound()
 ### get()
 ### getAll()
-### flipping properties
+### flipping properties (flipX , FlipY)
 ### setCam() 
 ### addBullet()
 ### addBulletIm()
