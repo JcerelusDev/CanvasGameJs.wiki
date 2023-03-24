@@ -52,3 +52,6 @@
 ### hitBox
 ### canDraw
 ### scale
+### HrpgCollider
+### VrpgCollider
+### getDistance
