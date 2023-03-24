@@ -6,7 +6,7 @@ Imagine you have :
 
 var obj1 = {x:20,y:70};
 
-var obj2 = {x:20,y:70};
+var obj2 = {x:60,y:30};
 
 and you need the gap that exists between them.
 
