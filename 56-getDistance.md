@@ -3,9 +3,9 @@ That method return the dustance existing between two objects A and B it is usefu
 
 #### How to use it ?
 Imagine you have :
-var obj1 ={x:20,y:70};
+var obj1 = {x:20,y:70};
 
-var obj2 ={x:20,y:70};
+var obj2 = {x:20,y:70};
 
 and you need the gap that exists between them.
 
