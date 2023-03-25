@@ -13,17 +13,17 @@ It has two parameters :
 2.- the object it can be player or enemies or npcs .
 
 ```javascript
-	    player.oldY = player.y;
+	    	    player.oldY = player.y;
 		    player.oldX = player.x;
 		
 		   
-	    controlPlayer()
+		    controlPlayer()
 		    game.setCollider(player,false)
 		     VrpgCollider("collision",player)
 		
+		
 		    game.setCollider(player,false)
 		     HrpgCollider("collision",player)
-
 
 ```
 
