@@ -1,4 +1,4 @@
-### Wat is VrpgCollider ?
+### What is VrpgCollider ?
 VrpgCollider has its already described it , it is a collision detector that use in rpg tiled map based game.
 
 It's job is to detect and at the same time respond for collision in vertical axis or y axis.
@@ -26,4 +26,5 @@ It has two parameters :
 		     HrpgCollider("collision",player)
 
 ```
+Both VrpgCollider and HrpgCollider should be used together like the code above.
 
