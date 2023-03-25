@@ -1,5 +1,5 @@
-### Wat is VrpgCollider ?
-VrpgCollider has its already described it , it is a collision detector that use in rpg tiled map based game.
+### Wat is HrpgCollider ?
+HrpgCollider has its already described it , it is a collision detector that use in rpg tiled map based game.
 
 It's job is to detect and at the same time respond for collision in horizontal axis or x axis.
 
