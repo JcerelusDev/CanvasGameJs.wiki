@@ -44,16 +44,32 @@ map has finished the loading process.
 
 ```javascript
 
-var level1 = new tiledMap("goodMap.json","tileIm",32)
-level1.load()
+const game = new Stage()
+      game.add(game.stage)
+      game.setSize(500,400)
+      game.setAnimation(15);
+     -----------------------
+     -----------------------
+     -----------------------
+  
+    game.update = function(){
 
-/*in drawGame method do the following
+    }
+
+   game.render = function(){
+      if(loader){
+     var level1 = new tiledMap("goodMap.json","tileIm",32)
+level1.load()
+  }
+}
+
+/*in render method do the following
  imagine we have three layers and we want the
 player to be placed behind trees
 */
 
 
-game.drawGame = function(){
+game.render = function(){
 if(loader){
    level1.renderLayer(data.layers[0])
    drawplayer()
@@ -65,9 +81,11 @@ if(loader){
 }
 
 
+
+
 ```
 
-##### How to handle collision detection if we use object layer in tiled
+##### How to handle collision detection between player and a specific object 
 
 You have to use :
 
@@ -75,10 +93,7 @@ tiledCollider()  method to detect
 collision between the player and
 a tiled object layer .
 
-#### Remember this is for top down based game
-
-
- #### For platformer style game look for 
+ #### For platformer style game collision between the player and. Non removable objects look for 
 
 <a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision">Platformer side's collision</a>
 
@@ -88,7 +103,9 @@ a tiled object layer .
 ###### Example with code
 ```javascript
 
-function checkTiledCollision(){
+/*In your game.update function or in a outside function and call it in game.update as follow :
+
+function checkCollision(){
 for(var obj of data.layers[3].objects){
 if(tiledCollider(player,obj)){
  //your code here
@@ -98,52 +115,19 @@ if(tiledCollider(player,obj)){
 
 }
 
-```
-
-
-
-For bottom side collision do as follow : 
-
-In your jumping controller function set isJumping to true
-
-```javascript
-
-var JumpTime = 0
-
-var jumpForce = 18
-function jump(){
-   if(JumpTime < 2){
-      JumpTime++
-     player.vy -=  jumpForce 
-     isJumping = true
-
-
-     
+game.update = function(){
+  
+   checkCollision();
 
 }
 
+
 ```
-
-#### JumpTime 
-JumpTime has to be set to zero everytime you are touching the top side of a tile ,so that you can jump again.
-
 
 ###### Good to know :
 data.layers is provided by the tiledMap class.
 
-the example above showed collision with objects layer
-where my objects layers is at layers index 3
 
-i loop through it and use if there is a collision between the player and any object
-in the map, if true write your collision response
-
-finally you just have to call the checkTiledCollision()
- in your player 
-controller function 
-
-left, right,down,up
-.
-checkTiledCollision is not a special function, this is just an example.
 
 #### How to draw  tiled object Layers ?
 
@@ -196,7 +180,7 @@ depending on your drawing order.
  
  
 ### objectAnimation
-that method is used to animate (object layer tile) with type of objectgroup
+that method is used to animate (objectlayer tile) with type of objectgroup
 
 ##### How to use it
 First you need to use tiled editor animation editor
