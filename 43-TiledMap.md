@@ -105,7 +105,7 @@ a tiled object layer .
 and 
 
 
-<a href="https://github.com/JcerelusDev/canvas00/wiki/54-HrpgCollider">HrpgCollider</a>
+<a href="https://github.com/JcerelusDev/canvas00/wiki/55-HrpgCollider">HrpgCollider</a>
 
 
 ###### Example with code
