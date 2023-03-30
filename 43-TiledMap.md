@@ -95,7 +95,7 @@ a tiled object layer .
 
  ##### For platformer style game collision between the player and non removable objects look for 
 
-<a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision">Platformer's sides collision</a>
+<a href="https://github.com/JcerelusDev/canvas00/wiki/47-Platformer-side's-collision">Platformer's sides collision</a>
 
 
  ##### For topdown style game collision between the player and non removable objects look for 
