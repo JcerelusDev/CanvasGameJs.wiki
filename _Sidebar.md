@@ -56,3 +56,4 @@
 ### VrpgCollider
 ### getDistance
 ### light
+### getAngle
