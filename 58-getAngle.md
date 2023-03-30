@@ -1,7 +1,7 @@
 ### What is getAngle
 
 getAngle is a method built to get the correct
-angle between two object (player,enemy) or (player.bullet, enemy)
+angle between two objects (player,enemy) or (player.bullet, enemy)
  and so on .
  
  with that pre-built method you anly have to pass two arguments inside the method
