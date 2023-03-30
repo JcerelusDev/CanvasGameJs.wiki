@@ -100,14 +100,12 @@ a tiled object layer .
 
  ##### For topdown style game collision between the player and non removable objects look for 
 
-<a href="https://github.com/JcerelusDev/canvas00/wiki/54-VrpgCollider
-">VrpgCollider</a>
+<a href="https://github.com/JcerelusDev/canvas00/wiki/54-VrpgCollider">VrpgCollider</a>
 
 and 
 
 
-<a href="https://github.com/JcerelusDev/canvas00/wiki/54-HrpgCollider
-">HrpgCollider</a>
+<a href="https://github.com/JcerelusDev/canvas00/wiki/54-HrpgCollider">HrpgCollider</a>
 
 
 ###### Example with code
