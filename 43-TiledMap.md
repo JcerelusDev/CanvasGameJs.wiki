@@ -194,12 +194,12 @@ that method is used to animate (objectlayer tile) with type of objectgroup
 
 ##### How to use it
 First you need to use tiled editor animation editor
-Then in your javascript code do the following in the drawGame method
+Then in your javascript code do the following in the game.render function
 
 objectAnimation(gidValue,tile objectName)
 
 ```javascript
-game.drawGame = function(){
+game.render = function(){
 if(loader){
 game.objectAnimation(61,"decor");
 }
