@@ -93,11 +93,21 @@ tiledCollider()  method to detect
 collision between the player and
 a tiled object layer .
 
- #### For platformer style game collision between the player and. Non removable objects look for 
+ ##### For platformer style game collision between the player and non removable objects look for 
 
 <a href="https://github.com/JcerelusDev/canvas00/wiki/46-Platformer-side's-collision">Platformer side's collision</a>
 
 
+ ##### For topdown style game collision between the player and non removable objects look for 
+
+<a href="https://github.com/JcerelusDev/canvas00/wiki/54-VrpgCollider
+">Platformer side's collision</a>
+
+and 
+
+
+<a href="https://github.com/JcerelusDev/canvas00/wiki/54-HrpgCollider
+">Platformer side's collision</a>
 
 
 ###### Example with code
