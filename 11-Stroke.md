@@ -13,6 +13,6 @@ color : "blue"
 
 strokeColor(player.color)
 
-Stroke(player.x,player.y,player.w,player.h)
+Stroke(player)
 ```
 
