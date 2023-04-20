@@ -2,11 +2,9 @@
 #### The drawGame or render is the game graphic renderer.
 It is responsible to display everything that you draw onto the stage.
 
-You can use it as it is by default it is (60 fps) 
-or you can specify your own Fps
+You need to specify your own Fps in the following method :
 
-### Example 
-Considering we use the same game object from the beginning
+<a href="https://github.com/JcerelusDev/canvas00/wiki/42-setAnimation">setAnimation</a>
 
 
 
