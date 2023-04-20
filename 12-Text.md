@@ -3,7 +3,7 @@ the Text Method allows you to draw text on the stage.
 
 ###  Example :
 ```javascript
-Text("white","italic","22px","courier","Hello World",-110,-30)
+Text("white","italic","22px","courier","Hello World",110,30)
 ```
 
 1 color
