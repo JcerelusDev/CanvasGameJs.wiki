@@ -57,3 +57,4 @@
 ### getDistance
 ### light
 ### getAngle
+### frame
