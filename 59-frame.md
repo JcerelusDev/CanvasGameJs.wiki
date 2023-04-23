@@ -8,7 +8,7 @@ At 60 fps it's obvious that animations will be very fast, in this case we can us
 ```javascript
 
 function left(){
-  player.vx = - 30
+  player.vx = - 60
 
   player.x += player.vx*SPEED
 
