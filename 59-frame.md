@@ -1,5 +1,5 @@
 ### What is frame ?
-Frame is a built-in counter that is incremented by frame per second in the nain game loop.
+Frame is a built-in counter that is incremented by frame per second in the main game loop.
 
 ### What can i do with frame ?
 At 60 fps it's obvious that animations will be very fast, in this case we can use it to reduce the speed of animations.
