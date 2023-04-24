@@ -58,3 +58,4 @@
 ### light
 ### getAngle
 ### frame
+### overLay
