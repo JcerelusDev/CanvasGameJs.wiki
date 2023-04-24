@@ -46,9 +46,9 @@ BLayer.draw()
 
 Remember you need to draw the parallax before the camera system.
 
-In the drawGame function do the following :
+In the render function do the following :
 ```javascript
-game.drawGame = function(){
+game.render = function(){
 drawParallax()
 game.setCam(player)
 }
