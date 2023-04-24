@@ -9,6 +9,9 @@ That gives you full control over the game loop , it is useful according to the t
 
 ```javascript
  game.setAnimation(fps)
+// this is the main loop
+ game.setAnimation(60)
+
 ```
 
 That method is also  used to resume game after being paused by using the previous method stopAnimation.
@@ -18,7 +21,7 @@ Do the following inside of your resume game function after being paused.
 
 ```javascript
 function resume(){
-game.setAnimation(15)
+game.setAnimation(60)
 }
 ```
 
