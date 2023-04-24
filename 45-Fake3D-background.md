@@ -34,7 +34,7 @@ to save them in an array like below
 ```javascript
 var BgLayers [layer1,layer2,layer3]
 
-function drawParaLlax(){
+function drawParallax(){
 for(BLayer of BgLayers){
 BLayer.update()
 BLayer.draw()
@@ -49,7 +49,7 @@ Remember you need to draw the parallax before the camera system.
 In the drawGame function do the following :
 ```javascript
 game.drawGame = function(){
-drawParaLlax()
+drawParallax()
 game.setCam(player)
 }
 ```
