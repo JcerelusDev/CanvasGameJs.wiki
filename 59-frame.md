@@ -45,4 +45,4 @@ function right(){
 
 ### Good to know :
    The above was an example .
-   You can reduce any animation with that technique by using the frame variable
+   You can reduce any animation with that technique by using the frame counter variable
