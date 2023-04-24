@@ -25,3 +25,7 @@ game.setAnimation(60)
 }
 ```
 
+##### Good to know :
+You can control animation's speed by using the following :
+<a href="https://github.com/JcerelusDev/canvas00/wiki/59-frame">frame</a>
+
