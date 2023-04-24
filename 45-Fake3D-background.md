@@ -64,11 +64,13 @@ your left controller and right controller movement.
 
 ````javascript
 function moveLeft(){
-player.x -=player.vx
-gameFrame--
+player.vx = - 8
+player.x +=player.vx
+gameFrame++
 }
 
-function moveLeft(){
+function moveRight(){
+player.vx = 8
 player.x +=player.vx
 gameFrame--
 }
