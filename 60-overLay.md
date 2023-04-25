@@ -7,16 +7,18 @@ That means it has the same width and height as the stage, it's goal is to create
 ```javascript
 const game = new Stage();
 
-      function MapSwitcher(url){
- game.overLay() 
-   if(mapPath.includes("level1.json")){
+function MapSwitcher(url){
+     game.overLay() 
+    
+ if(mapPath.includes("level1.json")){
     map = new tiledMap(mapPath,"img",16)  
      map.load()
     player.y = 90
     player.x = 30
     }
 
-     if(mapPath.includes("leftRoom.json")){
+     
+  else if(mapPath.includes("leftRoom.json")){
         map = new tiledMap(mapPath,"img",16)
         map.load()
         player.x = 380;
