@@ -11,8 +11,7 @@ function MapSwitcher(url){
      game.overLay() 
     
  
- 
-    if(mapPath.includes("level1.json")){
+      if(mapPath.includes("level1.json")){
     map = new tiledMap(mapPath,"img",16)  
      map.load()
     player.y = 90
