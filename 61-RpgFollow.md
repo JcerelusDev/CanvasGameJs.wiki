@@ -91,3 +91,5 @@ RpgFollow holds 3 arguments :
 }
 
 ```
+
+##### Remember enemy.row and enemy.col depend on your spritesheet, not to what i used.
