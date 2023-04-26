@@ -1,17 +1,21 @@
-### What is rpgFollow ?
-rpgFollow is used as an ai for enemies to follow player in a top down based game.
+### What is RpgFollow ?
+RpgFollow is used as an ai for enemies to follow player in a top down based game.
 The player can be chased or followed in 4 directions.
 
 ### How to use it ?
-rpgFollow holds 3 arguments :
 
-1.- the one to be chaed
+RpgFollow(a,b,gap)
+
+RpgFollow holds 3 arguments :
+
+
+1.- the one to be chased
 
 2.- the chaser or hunter
 
 3.- the gap or chaser range
 
-rpgFollow(a,b,gap)
+
 
 #### Example with code :
 
