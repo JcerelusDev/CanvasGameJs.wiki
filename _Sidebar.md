@@ -59,3 +59,4 @@
 ### getAngle
 ### frame
 ### overLay
+### rpgFollow
