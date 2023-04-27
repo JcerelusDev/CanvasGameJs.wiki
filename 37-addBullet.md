@@ -9,7 +9,7 @@ player object
 
 That code below will draw rectangular bullets.
 
-player.addBullet(x,y,w,h,color)
+player.addBullet(x,y,w,h,color,r,angle)
 
 ```javascript
 player.addBullet(player.x+player.w/2,player.y+25,2,3,"red")
@@ -25,11 +25,15 @@ h: 2 // height of the bullet
 
 color : red // color of the bullet
 
+r : radius of the bullet
+
+angle : angle it is useful for bullet Aim and rotation by angle
+
 The code above is just an example
 you can position your bullet , give any color you wish.
 
 That code below will draw circular bullets.
-player.addBullet(x,y,w,h,color,r)
+player.addBullet(x,y,w,h,color,r,angle)
 
 ```javascript
 /*if you want circular bullets set w and h to 0 and add your desired radius at the end.*/
@@ -49,69 +53,47 @@ color : red // color of the bullet
 
 r : 4 radius you can choose any numbers.
 
+angle : angle it is useful for bullet Aim and rotation by angle
+
+
 
 For the bullet to work you need
 to loop through it in the update function like that :
 
 ```javascript
-for(var i = 0; i < player.bullet.length; i++){
-var b = bullet[i]
-b.x+=5 or b.x-=5 or
+//shoot from right to left
+function Fire(){
+	for(var i = 0; i < player.bullet.length; i++){
+	var b = player.bullet[i]
+	  if(b.direction == 1){
+	     b.x+= 5
+	     b.flipX = false
+	
+	  }else{
+	    b.x-= 5
+	    b.flipX = true
+	  }
+	  
+	   //remove bullet outside of the camera for memory leak
+	  if(!canDraw(b,camera)){
+	  kill(player.bullet,i)
 
-b.y+= 5 or b.y -= 5 
-// depending on your player direction
+	  }
+	
+	  
+	}
+	
+
 }
 ```
 
-#### To prevent the bullet from coming back do this everytime you switch direction
+#### Good to know : 
+To prevent the bullet from coming back when the player turn left to right , the bullet direction is used so that the bullet keep it's own direction regardless the player direction.
 
-```javascript
-player.bullet = [];
+When bullet direction = 1 : bullet shot to the right
 
-/*this will empty your bullet array and start over
+when bullet direction = - 1 :
+bullet shot to the left
 
-do it in your left command and right command.
-*/
-
-
-
-```
-
-#### How To change bullet direction?
-
-###### Example :
-We want the the player to shoot to the (left or right) depending on the player direction
-
-Ex : you can declare a boolean variable
-
-``` javascript
-var faceLeft = false
-/*In your left controller function do as follow : */
-
-function left(){
-faceLeft = true
-player.bullet = [];
-}
-
-function right(){
-faceLeft = false
-player.bullet = [];
-}
-
-
-/*In your update function do the following : */
-
-for(var i = 0; i < player.bullet.length; i++){
-var b = bullet[i]
-
-if(faceLeft){
-b.x-=5;
-}else{ // that means player facing right
-b.x+=5
-}
-
-}
-
-```
 
 
