@@ -59,7 +59,7 @@ tile image index.
  ##### Example with a 32*32 tile image resolution
  
  ```javascript
- const grid = new createGrid(32,32,641,288,"red")
+ const grid = new createGrid(32,641,288,"red")
  
  const gridNumber = new addNumber(col,row,tSize,color,spaceX,spaceY)
  ```
