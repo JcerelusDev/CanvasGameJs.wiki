@@ -179,9 +179,9 @@ const layer1 = new tileMap(level1,12,13,18,32,16,"yourtileset32.png")
 const layer2 = new tileMap(level2,12,13,18,32,16,"yourtileset32.png",25,78)
 
 game.drawGame = function(){
-layer1.drawLevel()
+layer1.drawLayer()
 
-layer2.drawLevel()
+layer2.drawLayer()
 
 }
 
