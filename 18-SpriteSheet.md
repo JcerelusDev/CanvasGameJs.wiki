@@ -63,9 +63,14 @@ imagine the fourth row look right = row 3
 
 
 ```javascript
-var player = new SpriteSheet(0,3,80,76,110,300,32,32,10,10)
+var player = new SpriteSheet(0,3,80,76,110,300,32,32,0,0)
+
+###### velocities(vx and vy) should start with 0 then update them in control function.
+
+Remember in platformer game the vy will be changed in jumping function
 
 function moveLeft(){
+player.vx = - 30
 player.col++
 player.row = 2
 
@@ -73,11 +78,12 @@ if(player.col >=3){
 player.col = 0
 }
 
-player.x-= player.vx
+player.x+= player.vx*delta
 }
 
 
 function moveRight(){
+player.vx = 30
 player.col++
 player.row = 3
 
@@ -85,12 +91,13 @@ if(player.col >=3){
 player.col = 0
 }
 
-player.x+= player.vx
+player.x+= player.vx*delta
 
 }
 
 
 function moveUp(){
+player.vy = -30
 player.col++
 player.row = 1
 
@@ -99,10 +106,11 @@ player.col = 0
 }
 
 
-player.y-= player.vy
+player.y+= player.vy
 }
 
 function moveDown(){
+player.vx = 30
 player.col++
 player.row = 0
 
@@ -110,7 +118,7 @@ if(player.col >=3){
 player.col = 0
 }
 
-player.y+= player.vy
+player.y+= player.vy*delta
 }
 ```
 
