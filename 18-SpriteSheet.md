@@ -60,14 +60,14 @@ imagine the third row look left = row 2
 imagine the second row look up = row 1
 imagine the fourth row look right = row 3
 
+###### velocities(vx and vy) should start with 0 then update them in control function.
+
+##### Remember in platformer game the vy will be changed in jumping function
 
 
 ```javascript
 var player = new SpriteSheet(0,3,80,76,110,300,32,32,0,0)
 
-###### velocities(vx and vy) should start with 0 then update them in control function.
-
-Remember in platformer game the vy will be changed in jumping function
 
 function moveLeft(){
 player.vx = - 30
