@@ -29,5 +29,5 @@ Or
       }
 
 ```
-The player will fall to the ground automatically.
+The player will fall smoothly to the ground automatically.
 
