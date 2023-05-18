@@ -140,12 +140,14 @@ flipX and flipY
 
 ```javascript
 for(pb of player.bullet){
-  if(pb.direction == - 1)
-   pb.flipX = true
- 
-  if(pb.direction ==  1)
+  if(pb.direction == - 1){
      pb.flipX = true
-
+     pb.x-= 5
+ }
+  if(pb.direction ==  1){
+     pb.flipX = true
+     pb.x+= 5
+   }
 }
 
 ```
