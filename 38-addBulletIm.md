@@ -132,4 +132,23 @@ When bullet direction = 2 : bullet goes to the bottom
 when bullet direction = - 2 :
 bullet goes to the top
 
+##### Important 
+when using adBulletIm ,depending on the image each bullet has flip method : 
+flipX and flipY
+
+#### Example
+
+```javascript
+for(pb of player.bullet){
+  if(pb.direction == - 1)
+   pb.flipX = true
+ 
+  if(pb.direction ==  1)
+     pb.flipX = true
+
+}
+
+```
+
+Remember all of the above are examples, it depends on your image direction.
 
