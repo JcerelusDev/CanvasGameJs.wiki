@@ -61,3 +61,4 @@
 ### overLay
 ### rpgFollow
 ### createShadow
+### isClosest
