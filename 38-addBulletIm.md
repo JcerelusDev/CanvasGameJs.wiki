@@ -23,6 +23,23 @@ player.addBulletIm(player.x+player.w/2-5,player.y+player.h/2-7.5,10,10,"bullet.p
 
 That code above show you how to add image as bullet in your game.
 
+### Bullet direction 
+
+Every bullet has a built-in function method called direction.
+It is responsible for bullet direction, allows player to shoot in any direction.
+
+The directions are identified as numbers :
+
+left  = -1
+
+right  = 1
+
+up  = - 2
+
+
+down  =  2
+
+
 
 #### To shoot from left to right (Sidescroller games) 
 
