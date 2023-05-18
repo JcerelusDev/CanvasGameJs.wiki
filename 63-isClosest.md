@@ -13,13 +13,13 @@ It will return a distance variable which you can play with , in order to apply a
 ##### Code Example
 
 ```javascript
-  function playerAim(){
-for(var i=0;i<Enemies.length;i++){
+function playerAim(){
+  for(var i=0;i<Enemies.length;i++){
  var enemy = Enemies[i]
- if(game.isClosest(enemy,player) && enemy.x > player.x)
-    if(distance < 300)
-var angle = game.getAngle(player,enemy)
-   player.angle =  angle-90*Deg2Rad
+   if(game.isClosest(enemy,player) && enemy.x > player.x)
+      if(distance < 300)
+   var angle = game.getAngle(player,enemy)
+      player.angle =  angle-90*Deg2Rad
  
    }
 
@@ -30,9 +30,9 @@ var angle = game.getAngle(player,enemy)
 
 
 function createBullet(){
-var angle =  player.angle
-var x = player.canon.x+player.canon.w/2
-var y = player.canon.y+player.canon.h/4 
+    var angle =  player.angle
+    var x = player.canon.x+player.canon.w/2
+    var y = player.canon.y+player.canon.h/4 
 player.addBullet(x,y,2,6,"cyan",0,player.angle)
 
 
