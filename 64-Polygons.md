@@ -73,7 +73,7 @@ to be clear see the following :
  
  const enemy = new PolyGons(330,70,3,13,"white",0,-2,0,false)
  
- in the update function do the following
+ //in the update function do the following
  
  game.update = function(){
    if(player.checkCollision(enemy)){
