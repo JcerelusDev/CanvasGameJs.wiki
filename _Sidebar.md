@@ -62,3 +62,5 @@
 ### rpgFollow
 ### createShadow
 ### isClosest
+### PolyGons
+### getObjectLayer
