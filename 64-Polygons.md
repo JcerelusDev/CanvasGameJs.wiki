@@ -87,8 +87,7 @@ to be clear see the following :
 the code above check if the player collided 
 with the enemy then remove 1 from the player's life.
 
-#### How to check collision between a polygon shape and
-non-polygon shape (rectangle, circle) ?
+#### How to check collision between a polygon shape and non-polygon shape (rectangle, circle) ?
 
 To detect collision between a polygon and another type of shape use the following :
 
