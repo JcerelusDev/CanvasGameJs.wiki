@@ -3,6 +3,9 @@ PolyGons is a constructor that allows us to create non-complexe
 polygon shape or (convex polygon). It is useful if you want to create
 a polygon's based game.
 
+<a href="https://vm.tiktok.com/ZM2b7L82F">Polygon based Space-invaders</a>
+
+
 #### How to create a polygon
 It has 9 parameters :
 
