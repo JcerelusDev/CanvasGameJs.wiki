@@ -65,13 +65,13 @@ BottomCollider(collision,player,32,3)
 ```
 
 ##### Good to know
-For BottomCollider to work we need to set the  built-in boolean which is isJumping to true
+For BottomCollider to work we need to set the  built-in boolean which is object.isJumping to true
 
 ``` JAVASCRIPT
  var jumpForce = 20
  function jump(){
   player.vy -= jumpForce
-    isJumping = true
+    player.isJumping = true
      
 }
 ```
@@ -197,14 +197,21 @@ RightTiledCollider("collision",player)
 
 
 ##### Good to know
-For BottomTiledCollider to work we need to set the  built-in boolean which is isJumping to true.
+For BottomTiledCollider to work we need to set the  built-in boolean which is the object.isJumping to true.
+
+###### Example : 
+
+ player.isJumping = true
+
+enemy.isJumping = true
+
 
 
 ```javascript
 var jumpForce = 20
 
 function jump(){
-isJumping = true
+player.isJumping = true
 player.vy = - jumpForce
 
 }
