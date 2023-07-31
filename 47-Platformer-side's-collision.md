@@ -76,7 +76,7 @@ For BottomCollider to work we need to set the  built-in boolean which is object.
 }
 ```
 
-##### Very Importanttoto know for that method to work do as follow :
+##### Very Important to know for that method to work do as follow :
 
 ``` javascript
 const player = new SpriteSheet(6,6,51,71,100,1,32,32,0,0)
