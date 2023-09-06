@@ -60,4 +60,4 @@ function patrolling(){
 you should call that function if enemy.patrolling = true
 which must be the initial state of your enemy .
 
-For that i assume you have a state managenent fir each entity of your game.
+For that i assume you have a state management for each entity of your game.
