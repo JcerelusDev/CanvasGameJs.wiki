@@ -265,14 +265,14 @@ game.setCollider(player,false)
  /* i set isVisible to false for production, but in development you can set it to true
 
 */
+]
+game.setCollider(player,false)
+TopTiledCollider(data.layers[3,player)
+BottomTiledCollider(data.layers[3,player)
 
 game.setCollider(player,false)
-TopTiledCollider("collision",player)
-BottomTiledCollider("collision",player)
-
-game.setCollider(player,false)
-LeftTiledCollider("collision",player)
-RightTiledCollider("collision",player)
+LeftTiledCollider(,player)
+RightTiledCollider(data.layers[3"collision",player)
 
 
 }
@@ -285,5 +285,11 @@ game.render = function(){
 
 ```
 
+### Important 
+
+For better performance i changed the collision's layer's name by the collision layer's itself .
+That helps me to reduce computation and time of complexity in the code.
+
+In the example above , consider the fourth layers as my collision layer in your tiled map in could be different, don't forget tiled allows us to move layers and place them in position we like.
 
 
