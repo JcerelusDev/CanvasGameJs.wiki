@@ -68,10 +68,10 @@ game.setCollider(player,false)
 And the last one isTiled  is to true because i used tiled editor
 */
 
-TopTiledCollider("collision",player)
-BottomTiledCollider("collision",player)
-LeftTiledCollider("collision",player)
-RightTiledCollider("collision",player)
+TopTiledCollider(data.layers[3],player)
+BottomTiledCollider(data.layers[3],player)
+LeftTiledCollider(data.layers[3],player)
+RightTiledCollider(data.layers[3],player)
 
 
 }
