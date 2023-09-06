@@ -64,3 +64,4 @@
 ### isClosest
 ### PolyGons
 ### getObjectLayer
+### setSpriteImage
