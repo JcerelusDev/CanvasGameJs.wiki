@@ -33,7 +33,7 @@ function patrolling(){
   
                 enemy.x += enemy.vx
                 
-          var blocks = game.getObjectLayer("collision")
+          var blocks = Array.from(game.getObjectLayer("collision"))
           for(let block of blocks){
           if(!isCollide(enemy.detector,block)){
           enemy.vx *= - 1
@@ -44,21 +44,17 @@ function patrolling(){
           }
           }
           
-
-          
           }
                 
-            game.setSpriteImage(enemies, "src/enemy/run.png")
+     game.setSpriteImage(enemies, "src/enemy/run.png")
             if (frame % 4 == 0) {
                 enemy.col++
                 if (enemy.col > 4) {
                     enemy.col = 0
                 }
-            
-            
-            }
-            
-          }
+          
+            } 
+      }
 }
 
 ```
