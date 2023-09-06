@@ -1,5 +1,12 @@
-What is setSpriteImage ?
-This method allows us to attach image source to a sprite or a spritesheet.
+### What is setSpriteImage ?
+
+This method allows us to attach image source to a sprite or a spritesheet, instead of use the 
+
+```javascript
+player.image.src="player.png"
+
+```
+
 
 #### How to use it ?
 
