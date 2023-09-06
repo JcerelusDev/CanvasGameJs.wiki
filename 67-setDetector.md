@@ -29,8 +29,7 @@ function patrolling(){
   if (!loader) return
     for (let enemy of enemies) {
          game.setDetector(enemy,true)
-         enemy.detector.y = enemy.detector.y
-  
+     
                 enemy.x += enemy.vx
                 
           var blocks = Array.from(game.getObjectLayer("collision"))
