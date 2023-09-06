@@ -1,4 +1,4 @@
-The setDetector method is used for Enemy , Npcsand boss  patrolling phase in a platformer game ,so they may detect where there's no platform to walk on.
+The setDetector method is used for Enemy , Npc sand boss  patrolling phase in a platformer game ,so they may detect where there's no platform to walk on.
 
 ```javascript
   game.setDetector(character,show)
