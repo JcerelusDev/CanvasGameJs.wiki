@@ -65,3 +65,4 @@
 ### PolyGons
 ### getObjectLayer
 ### setSpriteImage
+### setDetector
