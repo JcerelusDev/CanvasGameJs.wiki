@@ -76,7 +76,7 @@ let food = new Food(10,"red")
    //food.image.src="apple.png"
     
 
-//handle food eaten
+//handle eaten food
 function eatFood(){
  for(let sb of snake.body){
  if(collidedFood(sb,food)){
