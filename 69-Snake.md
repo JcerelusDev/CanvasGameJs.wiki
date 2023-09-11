@@ -36,6 +36,10 @@ if(collidedFood(snb,food)){
 }
 ```
 
+### how do we know the player lost 
+
+The snake class has lost boolean method that is set to false at start, but you can set it to true if snake is collided with the game border or itself. Then stop the game with the method stopAnimation
+
 #### A huge code base :
 
 ```html
