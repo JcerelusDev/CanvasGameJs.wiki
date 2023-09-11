@@ -66,3 +66,4 @@
 ### getObjectLayer
 ### setSpriteImage
 ### setDetector
+### Snake
