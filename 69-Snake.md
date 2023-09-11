@@ -58,7 +58,6 @@ color:white;
 </head>
 <body>
 
-<script sr="canvas-game.min.js"></script>
 <script src="https://cdn.jsdelivr.net/gh/JcerelusDev/canvas00/Js/canvas.min.js"></script>
 <script src="uicontrol.js"></script>
 <script type="text/javascript">
