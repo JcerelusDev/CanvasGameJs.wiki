@@ -3,7 +3,7 @@ getObjectLayer is a method that allows us to access a specific object layer . It
  getObjectLayer(layername)
 
 ```javascript
- var blocks = Array.from(game.getObjectLayer("collision"))
+ var blocks = game.getObjectLayer("collision")
 
 for(const block of blocks){
   log(block.x)
