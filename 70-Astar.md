@@ -9,16 +9,16 @@ function enemyFollow(){
 
  for(let enemy of enemies){
 
-grid =  game.parse2D(data.layers[1])
+let grid =  game.parse2D(data.layers[1])
 
 let endX = Math.floor(player.x / data.tilewidth);
 let endY = Math.floor(player.y / data.tileheight);
 
 let startX =Math.floor(enemy.x / 16) 
 let startY =Math.floor(enemy.y /16) 
-//let astar = game.setAstar(16,data.layers[1],[0],900,true)
 
-astar = new Astar()
+
+let astar = new Astar()
  astar.setIterations(800)
 astar.setGrid(grid)
  astar.setAcceptableTiles([0])
@@ -77,3 +77,21 @@ astar.findPath(startX,startY,endX,endY,function(path){
 
 }
 ```
+
+#### Here's a short method :
+```javascript
+
+let astar = game.setAstar(16,data.layers[1],[0],900,true)
+```
+
+// 16 is for tileSize
+
+//data.layers[1] is the grid
+
+//[0] is the acceptable tile
+
+// 800 is iteration timer
+
+// true is the dialogmovement enabled
+
+you can jump directly in astar.findPath method
