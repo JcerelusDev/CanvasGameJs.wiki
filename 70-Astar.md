@@ -9,7 +9,7 @@ function enemyFollow(){
 
  for(let enemy of enemies){
 
-let grid =  game.parse2D(data.layers[1])
+let grid =  game.parse2D(data.layers[1]) // used to conver1 1d array into 2d array because the system worjs with 2d array
 
 let endX = Math.floor(player.x / data.tilewidth);
 let endY = Math.floor(player.y / data.tileheight);
@@ -92,6 +92,6 @@ let astar = game.setAstar(16,data.layers[1],[0],900,true)
 
 // 800 is iteration timer
 
-// true is the dialogmovement enabled
+// true is the dialogmovement enable
 
 you can jump directly in astar.findPath method
