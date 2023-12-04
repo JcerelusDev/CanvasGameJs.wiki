@@ -18,4 +18,10 @@ later
 let game = new Stage()
 
 var yourSoundVariable =  new game.playSound("yoursound.mp3")
+
+//control volume 
+yourSoundVariable.volume = 0.01 // to 1
+
+//set music loop to true for game play music 
+yourVariableSound.loop = true
 ```
