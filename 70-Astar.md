@@ -4,6 +4,7 @@ A* algorithm is a technique used to find the shortest path in a grid . In game p
 
 #### Here's a complete example using a json tiled map editor  :
 
+```javascript
 function enemyFollow(){
 
  for(let enemy of enemies){
@@ -75,3 +76,4 @@ astar.findPath(startX,startY,endX,endY,function(path){
 
 
 }
+```
