@@ -113,16 +113,17 @@ Do it as follow :
 
 function fixedColliders(){
     boss.collider.h = boss.h / 2.5
-        boss.collider.x = boss.x + boss.w / 2.8
+    boss.collider.x = boss.x + boss.w / 2.8
 }
 
-     game.setCollider(boss, true)
+ game.setCollider(boss, true)
           fixedColliders()
-        TopTiledCollider(data.layers[3], boss)
+        
+ TopTiledCollider(data.layers[3], boss)
 
-        game.setCollider(boss, false)
+ game.setCollider(boss, false)
         fixedColliders()
-LeftTiledCollider(data.layers[3], boss)
+  LeftTiledCollider(data.layers[3], boss)
         RightTiledCollider(data.layers[3], boss)
      
 ```
