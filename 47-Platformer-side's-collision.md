@@ -10,11 +10,10 @@ var my1dArr = [
    0,0,0,0,0
 ]
 
-var my2dArr = my1dArr.parse2D(my1dArr.length/3)
+var my2dArr = game.parse2D(my1dArr)
 
 ```
-##### Important 
-Without the division the system can't predefined the amount of rows needed.As you can see above we have three rows (in reality it's just 1 row in multiple columns)
+
 
 There are methods for all 4 sides :
 
