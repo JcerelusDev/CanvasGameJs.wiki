@@ -68,3 +68,4 @@
 ### setDetector
 ### Snake
 ### Astar pathfinding
+### avoidSameOverlapping
