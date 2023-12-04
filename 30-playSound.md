@@ -1,4 +1,6 @@
 ## How to use playSound method
+Considering using the same game object
+
 
 First of all what is that method
 
@@ -12,5 +14,8 @@ first you have to hold it in a
 variable so that you can use it
 later 
 ```javascript
-var yourSoundVariable =  new playSound("yoursound.mp3")
+
+let game = new Stage()
+
+var yourSoundVariable =  new game.playSound("yoursound.mp3")
 ```
