@@ -11,7 +11,7 @@ the game with one line of code
 
 Considering we want to stop the sound above
 ```javascript
-stopSound(yoursoundVariable)
+game.stopSound(yoursoundVariable)
 ```
 
 only one simple method
