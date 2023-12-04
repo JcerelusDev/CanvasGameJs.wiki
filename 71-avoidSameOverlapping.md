@@ -8,9 +8,9 @@ let game = new Stage()
 
 game.update = function(){
 //other code
-for(let enemy of enemies){
-game.avoidSameOverlapping(enemy)
-}
+
+game.avoidSameOverlapping(enemies)
+
 
 //other code
 
