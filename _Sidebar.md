@@ -67,3 +67,4 @@
 ### setSpriteImage
 ### setDetector
 ### Snake
+### Astar pathfinding
