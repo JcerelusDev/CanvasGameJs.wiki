@@ -69,7 +69,7 @@ astar.findPath(startX,startY,endX,endY,function(path){
   }
 
 });
-    game.avoidSameOverlapping(enemies) // learn about that methid later on .
+    game.avoidSameOverlapping(enemies) // learn about that method later on .
 
 }
 
