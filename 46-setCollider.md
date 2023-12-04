@@ -121,6 +121,8 @@ function fixedColliders(){
         
  TopTiledCollider(data.layers[3], boss)
 
+ BottomTiledCollider(data.layers[3],player)
+
  game.setCollider(boss, false)
         fixedColliders()
   LeftTiledCollider(data.layers[3], boss)
