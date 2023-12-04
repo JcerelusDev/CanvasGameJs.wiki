@@ -165,31 +165,30 @@ There are 4 collision detection
 #### How to use them ?
 It has 2 parameters 
 
-1 :  layername
+1 :  layer
 
 2 : object to be collided
 
-TopTiledCollider(lname,obj)
+TopTiledCollider(layer,obj)
 
 
 
 ```javascript
 //for vertical check
+//let's consider data.layers[3] is the collision object layer
 
 game.setCollider(player,false)
 
-TopTiledCollider("collision",player)
+TopTiledCollider(data.layers[3],player)
 
-BottomTiledCollider("collision",player)
+BottomTiledCollider(data.layers[3],player)
 
 
 //for horizontal check
 game.setCollider(player,false)
-LeftTiledCollider("collision",player)
+LeftTiledCollider(data.layers[3],player)
 
-RightTiledCollider("collision",player)
-
-
+RightTiledCollider(data.layers[3],player)
 
 ```
 
