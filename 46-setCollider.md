@@ -110,15 +110,19 @@ You can adjust the same way you would do it if it was a graphical game engine.
 Do it as follow :
 
 ``` javascript
-     game.setCollider(boss, true)
-        boss.collider.h = boss.h / 2.5
+
+function fixedColliders(){
+    boss.collider.h = boss.h / 2.5
         boss.collider.x = boss.x + boss.w / 2.8
+}
+
+     game.setCollider(boss, true)
+          fixedColliders()
         TopTiledCollider(data.layers[3], boss)
 
         game.setCollider(boss, false)
-        boss.collider.h = boss.h / 2.5
-        boss.collider.x = boss.x + boss.w / 2.8
-        LeftTiledCollider(data.layers[3], boss)
+        fixedColliders()
+LeftTiledCollider(data.layers[3], boss)
         RightTiledCollider(data.layers[3], boss)
      
 ```
