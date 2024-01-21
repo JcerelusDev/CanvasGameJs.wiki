@@ -33,3 +33,14 @@ let enemyImage = game.loadImage("enemy","src/enemy.image.png)
 game.setSpriteImage(enemyImage,enemies)
 
 ```
+
+#### Good to know :
+If your image doesn't have all of it's different frame frome one image, you can load different type of image.
+
+#### Example :
+let playerIdleIm = game.loadImage("player","playerIdle.png")
+
+let playerWalkIm = game.loadImage("player","playerwalk.png")
+
+and so on .
+Whenever you wish to changefrane in your player state, you can use setImage and then pico the exact image you need .
