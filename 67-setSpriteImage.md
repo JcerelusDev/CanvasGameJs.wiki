@@ -43,4 +43,4 @@ let playerIdleIm = game.loadImage("player","playerIdle.png")
 let playerWalkIm = game.loadImage("player","playerwalk.png")
 
 and so on .
-Whenever you wish to changefrane in your player state, you can use setImage and then pico the exact image you need .
+Whenever you wish to changefrane in your player state, you can use setSpriteImage and then pico the exact image you need.
