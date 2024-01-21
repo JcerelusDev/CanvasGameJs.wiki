@@ -64,6 +64,7 @@
 ### isClosest
 ### PolyGons
 ### getObjectLayer
+### loadImage
 ### setSpriteImage
 ### setDetector
 ### Snake
