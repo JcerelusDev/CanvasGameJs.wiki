@@ -13,16 +13,23 @@ player.image.src="player.png"
 You can provide a single game object or an array of game objects.
 
 ``` javascript
-let enemyImage = new SpriteSheet(0,0,48,48,150,140,32,32,0,0,"enemy")
-for(let enemy of enemies){
-game.setSpriteImage(enemyImage, enemy)
-}
+let player = new SpriteSheet(0,0,48,48,150,140,32,32,0,0,"player")
+
+let playerImage = game.loadImage("player","src/image/player.imsge")
+game.setSpriteImage(playerImage, player)
+
 
 ```
 
 Or
 ``` javascript
-let enemyImage = new SpriteSheet(0,0,48,48,150,140,32,32,0,0,"enemy")
+let enemies = []
+for(let enemyObject of enemyObjects){
+ enemies.push(new SpriteSheet(enemyObject.x,enemyObject.y,0,48,48,150,140,32,32,0,0,"enemy"))
+}
+
+let enemyImage = game.loadImage("enemy","src/enemy.image.png)
+
 game.setSpriteImage(enemyImage,enemies)
 
 ```
