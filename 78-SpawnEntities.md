@@ -17,7 +17,7 @@ sw = frameWidth
 
 sh = frameHeight
 
-type = spritesheet (if it's a spriteSheet image) or single (if it's a single image)
+type = "sheet" (if it's a spriteSheet image) or "single" (if it's a single image)
 
 array = an array of enemies / npcs and so one see example below
 
