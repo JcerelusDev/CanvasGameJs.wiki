@@ -5,7 +5,7 @@
 ### setBg()
 ### setBgSize()
 ### setBgRepeat()
-### ctx
+### buffer
 ### log
 ### rectColor()
 ### strokeColor()
