@@ -70,3 +70,9 @@
 ### Snake
 ### Astar pathfinding
 ### avoidSameOverlapping
+### preload
+### useImage
+### HealthBar
+### TinyBar
+### UseText
+### SpawnEntity
