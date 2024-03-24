@@ -6,14 +6,14 @@ The update method an argument which is the obj health, you'll learn more about i
 
 #### How to use it ?
  ```javascript   
-  new TinyBar(h,color,obj)  
+  new TinyBar(h,color,obj,borderColor)  
 h = height
 ```
 
 ```javascript
 let timer = setInterval(function(){
    for(let enemy of enemies){
-    enemy.healthbar = new TinyBar(3,"blue",enemy)  
+    enemy.healthbar = new TinyBar(3,"blue",enemy,"gold")  
    clearInterval(timer)
    }
 
