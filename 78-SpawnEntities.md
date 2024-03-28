@@ -46,3 +46,4 @@ for (let enemy of enemies) {
 
 spawnEnemies()
 ```
+In a game with multiple level you may call that function anytime you are loading a new map that has enemySpawn , fir this you nay have level switch function to switch from one level to another.
