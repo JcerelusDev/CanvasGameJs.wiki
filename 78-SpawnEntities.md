@@ -31,8 +31,6 @@ health = the health of the sprite
 ```javascript
 let enemies =[]
 
-let enemies =[]
-
  function spawnEnemies(){
 setTimeout(function(){
 let enemyList = new  SpawnEntities("enemySpawn", "enemy", 4, 6, 51, 71, "sheet", enemies, 24, 10)
