@@ -30,7 +30,6 @@
 ### isCollide()
 ### isInterCirc()
 ### playSound()
-### stopSound()
 ### get()
 ### getAll()
 ### flipping properties (flipX , FlipY)
