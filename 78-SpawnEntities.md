@@ -31,12 +31,20 @@ health = the health of the sprite
 ```javascript
 let enemies =[]
 
-async function spawnEnemies(){
-await new SpawnEntities("enemySpawn", "enemy", 4, 6, 51, 71, "sheet", enemies, 24, 10).asyncOperation();
+let enemies =[]
+
+ function spawnEnemies(){
+setTimeout(function(){
+let enemyList = new  SpawnEntities("enemySpawn", "enemy", 4, 6, 51, 71, "sheet", enemies, 24, 10)
+    enemyList.asyncOperation();
 for (let enemy of enemies) {
-    enemy.healthbar = new TinyBar(3, "blue", enemy);
+   enemy.healthbar = new TinyBar(3, "white", enemy,"steelblue");
 }
 
+},1000) // depending on the amount of enemies the timeout may be higher or lower 
+
+
 }
+
 spawnEnemies()
 ```
