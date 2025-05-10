@@ -47,7 +47,7 @@ map has finished the loading process.
 const game = new Stage()
       game.add(game.stage)
       game.setSize(500,400)
-      game.setAnimation(15);
+      game.setAnimation(60);
      -----------------------
      -----------------------
      -----------------------
