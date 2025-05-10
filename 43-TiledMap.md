@@ -52,14 +52,21 @@ const game = new Stage()
      -----------------------
      -----------------------
   
-    game.update = function(){
+
+
+
+
+         var level1 = new tiledMap("goodMap.json","tileIm",32)
+level1.load()
+
+game.update = function(){
 
     }
 
    game.render = function(){
       if(loader){
-     var level1 = new tiledMap("goodMap.json","tileIm",32)
-level1.load()
+    level1.renderLayer(data.layers[0])
+
   }
 }
 
