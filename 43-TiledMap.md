@@ -15,7 +15,7 @@ In your json file go to the tilesets[] and remove all of the slashes in image pa
 
 | the path = your map.json url
 
-|| a name for the image
+|| the relative path of the image
 
 ||| the tiledwidth : 16, 32, 64 and so on you can see that
 in your json file.
@@ -24,7 +24,7 @@ in your json file.
 2) You need to use that method :
  
  ```javascript
- new tiledMap(url,"name for the image",size)
+ new tiledMap(url,"assets",size)
 ```
 
 3) load the map 
