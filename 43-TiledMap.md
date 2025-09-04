@@ -11,20 +11,18 @@ In your json file go to the tilesets[] and remove all of the slashes in image pa
 
 ##### How to use tiledMap method ?
 
-1) the tiledMap class has three parameters :
+1) the tiledMap class has two parameters :
 
 | the path = your map.json url
 
-|| the relative path of the image
-
-||| the tiledwidth : 16, 32, 64 and so on you can see that
+|| the tiledwidth : 16, 32, 64 and so on you can see that
 in your json file.
 
 
 2) You need to use that method :
  
  ```javascript
- new tiledMap(url,"assets",size)
+       let map = new tiledMap(mapPath, 16) // you can make map global if you have multiple scenes
 ```
 
 3) load the map 
@@ -56,18 +54,48 @@ const game = new Stage()
 
 
 
-         var level1 = new tiledMap("goodMap.json","tileIm",32)
+         var level1 = new tiledMap("goodMap.json",32)
 level1.load()
 
 game.update = function(){
 
     }
 
-   game.render = function(){
-      if(loader){
-    level1.renderLayer(data.layers[0])
+//example with multiple scenes
 
-  }
+    let baseUrl = "maps"
+game.render = () => {
+    if (loader) {
+        let world = game.worldThroughCamera()
+       game.renderBatch(platformBg, "background")
+        game.setCam(player, world)
+        if (mapPath == `${baseUrl}/scene1.json`) {
+            map.renderLayer(data.layers[0], `${baseUrl}/another-world-tileset.png`)
+            map.renderLayer(data.layers[1], `${baseUrl}/another-world-tileset.png`)
+            game.renderBatch(player, 'sheet')
+            map.renderLayer(data.layers[2], `${baseUrl}/another-world-tileset.png`)
+            game.renderBatch(game.keys, 'sheet')
+
+        }
+
+        if (mapPath == `${baseUrl}/scene2.json`) {
+            map.renderLayer(data.layers[0], `${baseUrl}/gothic-castle-background.png`)
+            map.renderLayer(data.layers[1], `${baseUrl}/tileset.png`)
+            map.renderLayer(data.layers[2], `${baseUrl}/gothic-castle-background.png`)
+            game.renderBatch(player, 'sheet')
+            game.renderBatch(game.burgers, 'sheet')
+        }
+
+        if (mapPath == `${baseUrl}/scene3.json`) {
+            map.renderLayer(data.layers[0], `${baseUrl}/gothic-castle-tileset.png`)
+            map.renderLayer(data.layers[1], `${baseUrl}/Tiles.png`)
+            map.renderLayer(data.layers[2], `${baseUrl}/another-world-tileset.png`)
+            game.renderBatch(player, 'sheet')
+            game.renderBatch(game.croissants, 'sheet')
+        }
+
+    }
+
 }
 
 /*in render method do the following
@@ -78,10 +106,10 @@ player to be placed behind trees
 
 game.render = function(){
 if(loader){
-   level1.renderLayer(data.layers[0])
+   level1.renderLayer(data.layers[0],"pathtoyourimage.png")
    drawplayer()
-   level1.renderLayer(data.layers[1])
-   level1.renderLayer(data.layers[2])
+   level1.renderLayer(data.layers[1],"pathtoyourimage.png")
+   level1.renderLayer(data.layers[2],"pathtoyourimage.png")
 
 }
 
@@ -148,33 +176,17 @@ data.layers is provided by the tiledMap class.
 
 There are 2 ways to accomplish that.
 
-1 .- RenderObjectLayer(gid) // see that in your json file
+1 .- RenderObjectLayer(layer,tilesetImage,gid) // see that in your json file
 
 2 .- RenderObjectLayer() without passing gid
 
 ##### Good to know :
 If you want to render object without passing their gid value.
 
- In tiled editor when you place object image you can see on the left its properties, the type is empty modify it with a type of "auto".
+ In tiled editor when you place object image you can see on the left its properties, the class is empty modify it with a clasd of "auto".
 
 To render the object(s) , you need to call RenderObjectLayer even once.
 
-
-
-Example  :
-```javascript
-var map = new tiledMap("mymap.json","tileIm",16)
-```
- 
- 1.- Inside of (if loader condition) do the following :
-
-```javascript
-map.RenderObjectsLayer(gid)
-// to draw a specific object
-
-//all objects with type of auto will be rendered.
-
-```
 
 
 You can decide to place the player behind object layers or in front of them
@@ -189,7 +201,7 @@ depending on your drawing order.
  Example : what if you want a key or an exit box to appear only after a boss die.
  
  ```javascript
- map.RenderObjectsLayer(28)
+ map.RenderObjectsLayer(layer,tilesetImage,gid)
  ```
  That specific image will be drawn
  
@@ -201,12 +213,13 @@ that method is used to animate (objectlayer tile) with type of objectgroup
 First you need to use tiled editor animation editor
 Then in your javascript code do the following in the game.render function
 
-objectAnimation(gidValue,tile objectName)
+objectAnimation(gidValue,tile objectName,tilesetImage)
 
 ```javascript
 game.render = function(){
 if(loader){
-game.objectAnimation(61,"decor");
+
+game.objectAnimation(61,"decor","pathtoyourinage png");
 }
 }
 ```
