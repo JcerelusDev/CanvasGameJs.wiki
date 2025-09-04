@@ -63,8 +63,6 @@
 ### isClosest
 ### PolyGons
 ### getObjectLayer
-### loadImage
-### setSpriteImage
 ### setDetector
 ### Snake
 ### Astar pathfinding
@@ -75,3 +73,4 @@
 ### TinyBar
 ### UseText
 ### SpawnEntities
+### getEntityCount
