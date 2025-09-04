@@ -12,9 +12,9 @@ It waits until the game loader is ready, then calls your callback with the entit
 
 ## Usage
 
-```javascript
+``` javascript
 getEntityCount(layerName, checkEntityLength, callback);
-
+```
 
 
 Parameters
