@@ -3,8 +3,11 @@
 tiledMap is a class that allows us to parse json tiled map
 and rendering the map on the stage.
 
+
 ### Good to know 
 When you are creating your tileset in tiled you need to check the embedded checkbox.
+
+### You can use multiple tilesets images,but a tileset by layer
 
 
 In your json file go to the tilesets[] and remove all of the slashes in image path
