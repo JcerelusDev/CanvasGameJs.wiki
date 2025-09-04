@@ -33,6 +33,9 @@ callback (function)
 Function that will receive the entity count once available.
 
 
+#### Important 
+It works hand to hand with ###### SpawnEntities
+
 #### How to use ?
 
 
