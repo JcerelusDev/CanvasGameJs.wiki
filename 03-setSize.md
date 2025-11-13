@@ -9,5 +9,10 @@ game.add(game.stage);
 /* set the width and the height
 game.setSize(width,height);
 */
-game.setSize(400,350);
+game.setSize(320,180); // it will be scaled
+```
+
+##### important for full screen
+```javascript
+use game.fullScreen = true
 ```
