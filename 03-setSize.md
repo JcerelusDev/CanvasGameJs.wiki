@@ -15,5 +15,7 @@ game.setSize(320,180); // it will be scaled
 ##### important for full screen
 ```javascript
 const game = new Stage()
+game.add(stage)
  game.fullScreen = true
+game.setSize(320,180)
 ```
