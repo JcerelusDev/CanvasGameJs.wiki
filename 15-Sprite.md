@@ -57,7 +57,7 @@ var isAttack = false
 
       // update
     game.update = 
-     function(secondPassed){
+     function(delta){
 
          //controller
           movement()
@@ -79,8 +79,8 @@ var isAttack = false
 
     // render
      game.render = function(){
-        player.drawSprite()
-        sword.drawSprite()
+        game.renderBatch(player)
+        game.renderBatch(sword)
         
  }
 
@@ -186,7 +186,7 @@ top: 60%;
 
 const game = new Stage()
    game.add(game.stage)
-   game.setSize(290,250)
+   game.setSize(320,180)
    
 
 
@@ -236,9 +236,9 @@ sword.y = player.y + player.h/1.5
      
     
      game.render = function(){
-        player.drawSprite()
-        sword.drawSprite()
-        enemy.drawSprite()
+        game.renderBatch(player)
+        game.renderBatch(sword)
+        game.renderBatch(enemy)
 
       
   
