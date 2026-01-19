@@ -1,5 +1,5 @@
-## How to use the drawGame or render method
-#### The drawGame or render is the game graphic renderer.
+## How to use the  render method
+#### The  render is the game graphic renderer.
 It is responsible to display everything that you draw onto the stage.
 
 You need to start the system loop by using the following method :
