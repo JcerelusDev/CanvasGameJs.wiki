@@ -213,7 +213,7 @@ const enemy = new Sprite(170,100,32,32,8,8,"gold",0)
 
 
 
-    game.update = function(secondPassed){
+    game.update = function(delta){
 
           movement()
 
@@ -308,14 +308,7 @@ sword.w = 40 // used to hide the sword
  controllerBox.appendChild(downB)
  controllerBox.appendChild(upB)
  controllerBox.appendChild(fireB)
- 
- 
 
- 
-
- 
- 
- 
  let rightPress = false
  let leftPress = false
  let downPress = false
@@ -374,28 +367,11 @@ sword.w = 40 // used to hide the sword
   fireB.ontouchend = function(){
    isAttack = false
   }
-   
   
- 
- 
- 
- 
-
- 
- 
- 
-
- 
- 
-
- 
- 
  function movement(){
 
  if(leftPress){
  left()
- 
- 
  
  }
  
