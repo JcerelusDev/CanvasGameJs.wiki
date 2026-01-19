@@ -1,4 +1,4 @@
-# Preload assets
+# assets.preload
 
 Preloading assets is used to prevent failure,
 when animating sprite, you don't need to continuously requesting new images ir sounds  over and over.
