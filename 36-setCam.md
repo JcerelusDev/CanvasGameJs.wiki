@@ -23,12 +23,7 @@ var map = [
        [0,0,0,0]
 ]
 
-var gameWorld ={
-x:0,
-y:0,
-width:map[0].length,
-height: map.length
-}
+var world = game.worldThrouhCamera()
 ```
 
 if it was created with tiled 
@@ -37,12 +32,7 @@ in your json file you will get : the width and tilewidth values,
 the height and tileheight values
 
 ```javascript
-  var gameWorld ={
-   x:0,
-   y:0,
-   width:width value * tilewidth value (100*32),
-   height:height value * tileheight value (20*32)
-}
+  var world = game.worldThrouhCamera()
 
 ```
 
@@ -55,9 +45,9 @@ the height and tileheight values
 Considering we are using the same player object and game object
 
 ```javascript
-var gameWorld ={x:0,y:0,width:100*32,height:12*32}
-game.drawGame = function(){
-game.setCam(player,gameWorld )
+var world = game.worldThrouhCamera()
+game.render = function(){
+game.setCam(player,world )
 
 // then draw everything after setCam
 }
