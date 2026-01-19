@@ -1,4 +1,5 @@
 ### What is CreateParticle
+particlePol is,abuilt in global object 
 
 particlePool.createParticle is used to simulate explosion or destruction of an enemy or an object from the stage.
 
