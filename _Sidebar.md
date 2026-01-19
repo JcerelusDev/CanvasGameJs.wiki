@@ -12,7 +12,7 @@
 ### Rect()
 ### Stroke()
 ### Text()
-### drawGame() Or render()
+###  render()
 ### update()
 ### Sprite()
 ### drawSprite()
@@ -67,10 +67,12 @@
 ### Snake
 ### Astar pathfinding
 ### avoidSameOverlapping
-### preload
+### assets
 ### useImage
 ### HealthBar
 ### TinyBar
 ### UseText
 ### SpawnEntities
 ### getEntityCount
+### self.cameraShake
+### self.freeze
