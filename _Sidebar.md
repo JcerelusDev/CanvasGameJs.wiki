@@ -76,3 +76,4 @@
 ### getEntityCount
 ### self.cameraShake
 ### self.freeze
+### RenderText
